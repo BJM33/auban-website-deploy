@@ -3359,6 +3359,11 @@
     .badge-chim-stream { color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
     .caption-tag-chim { background: #243018; color: var(--phosphor-bright); }
     .layer-num-chim { color: var(--phosphor-bright); }
+    .kicker-chim { color: var(--phosphor-bright); }
+    .header-cta-chim { background: #243018; color: var(--phosphor-bright); border: 1px solid rgba(163,230,53,.45); border-radius: 6px; padding: 8px 12px; font-family: var(--font-mono); font-size: 11px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+    .header-cta-chim:hover { background: #2d3d1e; }
+    .hero-pill-chim { border-color: rgba(163,230,53,.4); color: var(--phosphor-bright); }
+    .stream-chim { border-color: rgba(163,230,53,.4); }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3380,6 +3385,11 @@
         <span class="ribbon-desc">TECH CORPORATE CONSULTANCY · M&amp;A · STRATEGY</span>
       </div>
       <div class="ribbon-sep">┃</div>
+            <div class="ribbon-sep">┃</div>
+      <div class="ribbon-unit">
+        <span class="ribbon-kicker kicker-chim">CHIMANIMANI TECHNOLOGIES</span>
+        <span class="ribbon-desc">SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</span>
+      </div>
       <div class="ribbon-hubs">
         <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
         <span>LONDON · PARIS · AMSTERDAM · BRUXELLES · LILLE</span>
@@ -3425,6 +3435,7 @@
       <div class="header-actions">
         <div class="header-dual-cta">
           <button type="button" class="header-cta-tech" onclick="openOutlookPopout('technology')" title="Open Outlook Technology Briefing">Tech Squads ↗</button>
+          <button type="button" class="header-cta-chim" onclick="openOutlookPopout('compute')" title="Open Chimanimani Compute Briefing">Compute Engagement ↗</button>
           <button type="button" class="header-cta-advisory" onclick="openOutlookPopout('advisory')" title="Open Outlook Advisory Briefing">Advisory Mandate ↗</button>
         </div>
         </div>
@@ -3435,6 +3446,7 @@
 
           <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
           <a href="#divisions" onclick="setScoperDivision('advisory')">AUBAN ADVISORY : CONSEIL CORPORATE &amp; TECH M&amp;A</a>
+                    <a href="#divisions" onclick="setScoperDivision(\'compute\')">CHIMANIMANI TECHNOLOGIES : SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</a>
           <a href="#edge-platform">Auban Edge: Products &amp; European Platform</a>
           <a href="#bridge">Operational Bridge</a>
           <a href="#careers">Careers &amp; Recruitment</a>
@@ -3466,6 +3478,10 @@
             <span class="pulse-dot" style="color:var(--brass-light);"></span>
             AUBAN ADVISORY
           </span>
+                    <span class="hero-pill hero-pill-chim">
+            <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
+            CHIMANIMANI TECHNOLOGIES
+          </span>
           <span class="hero-pill hero-pill-london">
             LONDON · PARIS · AMSTERDAM · BRUXELLES · LILLE
           </span>
@@ -3473,7 +3489,7 @@
 
         <h1>Auban Technologies.<br><span class="highlight-military">Decide, build, protect.</span></h1>
 
-        <p class="hero-lead"><strong>Auban Technologies</strong> designs, secures and operates critical systems, from cloud to cyber defence and data. <strong>Auban Advisory</strong>, its advisory division, illuminates the transactions, risks and governance choices that guide this engineering.</p>
+        <p class="hero-lead"><strong>Auban Technologies</strong> designs, secures and operates critical systems, from cloud to cyber defence and data. <strong>Auban Advisory</strong> illuminates the transactions, risks and governance choices. <strong>Chimanimani Technologies</strong> engineers the sovereign compute — AI, quant and robotics — that powers them.</p>
 
         <div class="hero-actions">
           <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology')">
@@ -3704,9 +3720,9 @@
             <span class="eyebrow-rule"></span>
             COMMERCIAL ARCHI-STRUCTURE
           </div>
-          <h2>Auban Technologies on the front line.<br><span style="color:var(--ink-muted);">Auban Advisory to illuminate decisions.</span></h2>
+          <h2>Three engineering forces.<br><span style="color:var(--ink-muted);">One group: systems, counsel, compute.</span></h2>
         </div>
-        <p>Auban Technologies carries architecture, security and operations. Its Auban Advisory division brings technology diligence and strategic counsel to executives and investors. Both teams share a single trajectory from decision to implementation.</p>
+        <p><strong>Auban Technologies</strong> carries architecture, security and operations. <strong>Auban Advisory</strong> brings technology diligence and strategic counsel to executives and investors. <strong>Chimanimani Technologies</strong> engineers the sovereign compute platform — AI, quant and robotics — at industrial scale. The three forces share one trajectory from decision to implementation.</p>
       </div>
 
       <div class="dual-division-grid tri-division-grid">
@@ -4209,6 +4225,34 @@
             </div>
           </div>
         </div>
+        
+          <!-- Column 3: Compute Stream -->
+          <div class="pipeline-column stream-chim">
+            <div class="pipeline-header">
+              <span class="stream-badge badge-chim-stream">CHIMANIMANI TECHNOLOGIES</span>
+              <h4>SOVEREIGN COMPUTE</h4>
+            </div>
+            <div class="pipeline-nodes">
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 01</span>
+                <strong>Compute Readiness &amp; Workload Qualification</strong>
+                <p>Workload profiling, capacity qualification and the engineering path to sovereign compute.</p>
+                <span class="node-metric metric-tech">Investment-gated delivery</span>
+              </div>
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 02</span>
+                <strong>AI, Quant &amp; Robotics Platform Engineering</strong>
+                <p>GPU cluster design, deterministic research environments and edge compute for robotics.</p>
+                <span class="node-metric metric-tech">Rack-scale engineering</span>
+              </div>
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 03</span>
+                <strong>Campus Power, Fibre &amp; Scale-Out</strong>
+                <p>Industrial power, inter-campus fibre and phased multi-region build-out.</p>
+                <span class="node-metric metric-tech">Industrial-class capacity</span>
+              </div>
+            </div>
+          </div>
         <figcaption class="diagram-footer-caption"><span>◆ Integrated trajectory:</span> Auban Technologies drives implementation. Its Auban Advisory division passes diligence findings and governance decisions to the engineering logbook.</figcaption>
       </figure>
     </div>
@@ -5092,6 +5136,26 @@
             <li>Zero Leakage</li>
           </ul>
           <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Candidature : Senior Consultant AI Governance')">
+            Postuler via Outlook ↗
+          </button>
+        </article>
+        <!-- Position 5: Chimanimani Compute Engineering -->
+        <article class="career-card crosshair-corner">
+          <div class="career-header">
+            <span class="division-badge badge-chim">CHIMANIMANI TECHNOLOGIES // SOVEREIGN COMPUTE</span>
+            <span class="career-location">Lille · Paris · Amsterdam</span>
+          </div>
+          <h3>Principal Engineer — Sovereign Compute Infrastructure</h3>
+          <p class="career-desc">
+            Engineering high-density GPU clusters, deterministic quant research environments and robotics edge compute. Rack-scale power, inter-campus fibre and industrial cooling design for sovereign AI workloads.
+          </p>
+          <ul class="career-tags">
+            <li>GPU Clusters</li>
+            <li>Industrial Power</li>
+            <li>Fibre Topology</li>
+            <li>Sovereign AI</li>
+          </ul>
+          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('compute', 'Candidature : Principal Engineer Sovereign Compute Infrastructure')">
             Postuler via Outlook ↗
           </button>
         </article>

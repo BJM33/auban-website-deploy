@@ -3359,6 +3359,11 @@
     .badge-chim-stream { color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
     .caption-tag-chim { background: #243018; color: var(--phosphor-bright); }
     .layer-num-chim { color: var(--phosphor-bright); }
+    .kicker-chim { color: var(--phosphor-bright); }
+    .header-cta-chim { background: #243018; color: var(--phosphor-bright); border: 1px solid rgba(163,230,53,.45); border-radius: 6px; padding: 8px 12px; font-family: var(--font-mono); font-size: 11px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+    .header-cta-chim:hover { background: #2d3d1e; }
+    .hero-pill-chim { border-color: rgba(163,230,53,.4); color: var(--phosphor-bright); }
+    .stream-chim { border-color: rgba(163,230,53,.4); }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3380,6 +3385,11 @@
         <span class="ribbon-desc">STRATEGISCH ADVIES · TECH M&amp;A · BEDRIJFSVOERING</span>
       </div>
       <div class="ribbon-sep">┃</div>
+            <div class="ribbon-sep">┃</div>
+      <div class="ribbon-unit">
+        <span class="ribbon-kicker kicker-chim">CHIMANIMANI TECHNOLOGIES</span>
+        <span class="ribbon-desc">SOEVEREIN AI · QUANT · ROBOTICA-REKENKRACHT</span>
+      </div>
       <div class="ribbon-hubs">
         <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
         <span>LONDON · PARIS · AMSTERDAM · BRUXELLES · LILLE</span>
@@ -3425,6 +3435,7 @@
       <div class="header-actions">
         <div class="header-dual-cta">
           <button type="button" class="header-cta-tech" onclick="openOutlookPopout('technology')" title="Open Outlook Technology Briefing">Tech Squads ↗</button>
+          <button type="button" class="header-cta-chim" onclick="openOutlookPopout('compute')" title="Chimanimani Rekenkracht-briefing">Rekenkracht-mandaat ↗</button>
           <button type="button" class="header-cta-advisory" onclick="openOutlookPopout('advisory')" title="Open Outlook Advisory Briefing">Advisory Mandaat ↗</button>
         </div>
         </div>
@@ -3435,6 +3446,7 @@
 
           <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
           <a href="#divisions" onclick="setScoperDivision('advisory')">AUBAN ADVISORY : CONSEIL CORPORATE &amp; TECH M&amp;A</a>
+                    <a href="#divisions" onclick="setScoperDivision(\'compute\')">CHIMANIMANI TECHNOLOGIES : SOVEREIN AI · QUANT · ROBOTICA-REKENKRACHT</a>
           <a href="#edge-platform">Auban Edge: Producten &amp; Europees Platform</a>
           <a href="#bridge">Operationele Brug</a>
           <a href="#careers">Carrières &amp; Recrutement</a>
@@ -3465,6 +3477,10 @@
           <span class="hero-pill hero-pill-advisory">
             <span class="pulse-dot" style="color:var(--brass-light);"></span>
             AUBAN ADVISORY
+          </span>
+                    <span class="hero-pill hero-pill-chim">
+            <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
+            CHIMANIMANI TECHNOLOGIES
           </span>
           <span class="hero-pill hero-pill-london">
             LONDON · PARIS · AMSTERDAM · BRUXELLES · LILLE
@@ -3704,9 +3720,9 @@
             <span class="eyebrow-rule"></span>
             COMMERCIËLE ARCHITECTUUR
           </div>
-          <h2>Auban Technologies en première ligne.<br><span style="color:var(--ink-muted);">Auban Advisory pour éclairer les décisions.</span></h2>
+          <h2>Drie ingenieurskrachten.<br><span style="color:var(--ink-muted);">Één groep: systemen, advies, rekenkracht.</span></h2>
         </div>
-        <p>Auban Technologies porte l'architecture, la sécurité et les opérations. Sa division Auban Advisory apporte la diligence technologique et le conseil stratégique aux dirigeants et investisseurs. Les deux équipes partagent une même trajectoire de décision et de mise en œuvre.</p>
+        <p><strong>Auban Technologies</strong> draagt architectuur, veiligheid en operaties. <strong>Auban Advisory</strong> brengt technologische diligence en strategisch advies naar directies en investeerders. <strong>Chimanimani Technologies</strong> ontwerpt het soevereine rekenplatform — AI, quant en robotica — op industriële schaal. De drie krachten delen één traject van besluit tot implementatie.</p>
       </div>
 
       <div class="dual-division-grid tri-division-grid">
@@ -4209,6 +4225,34 @@
             </div>
           </div>
         </div>
+        
+          <!-- Column 3: Compute Stream -->
+          <div class="pipeline-column stream-chim">
+            <div class="pipeline-header">
+              <span class="stream-badge badge-chim-stream">CHIMANIMANI TECHNOLOGIES</span>
+              <h4>SOVEREIGN COMPUTE</h4>
+            </div>
+            <div class="pipeline-nodes">
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 01</span>
+                <strong>Compute Readiness &amp; Workload Qualification</strong>
+                <p>Workload profiling, capacity qualification and the engineering path to sovereign compute.</p>
+                <span class="node-metric metric-tech">Investment-gated delivery</span>
+              </div>
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 02</span>
+                <strong>AI, Quant &amp; Robotics Platform Engineering</strong>
+                <p>GPU cluster design, deterministic research environments and edge compute for robotics.</p>
+                <span class="node-metric metric-tech">Rack-scale engineering</span>
+              </div>
+              <div class="pipeline-node">
+                <span class="node-tag tag-tech">GATE 03</span>
+                <strong>Campus Power, Fibre &amp; Scale-Out</strong>
+                <p>Industrial power, inter-campus fibre and phased multi-region build-out.</p>
+                <span class="node-metric metric-tech">Industrial-class capacity</span>
+              </div>
+            </div>
+          </div>
         <figcaption class="diagram-footer-caption"><span>◆ Trajectoire intégrée :</span> Auban Technologies pilote la mise en œuvre. Sa division Auban Advisory transmet les constats de diligence et les décisions de gouvernance au carnet d'ingénierie.</figcaption>
       </figure>
     </div>
@@ -4415,7 +4459,7 @@
       <div class="package-tabs">
         <button type="button" class="pkg-tab-btn active tab-pkg-tech" data-pkg="tech">Auban Technologies : Cyber Defence · Cloud · Data &amp; IA · Ops</button>
         <button type="button" class="pkg-tab-btn tab-pkg-adv" data-pkg="advisory">Auban Advisory : M&amp;A · Transacties · Corporate Finance</button>
-        <button type="button" class="pkg-tab-btn tab-pkg-chim" data-pkg="compute">Chimanimani Technologies : Sovereign AI · Quant · Robotica-rekenkracht</button>
+        <button type="button" class="pkg-tab-btn tab-pkg-chim" data-pkg="compute">Chimanimani Technologies : Soevereine AI · Quant · Robotica-rekenkracht</button>
       </div>
 
       <!-- ADVISORY PACKAGES -->
@@ -5093,6 +5137,26 @@
             <li>Zero Leakage</li>
           </ul>
           <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Candidature : Senior Consultant AI Governance')">
+            Postuler via Outlook ↗
+          </button>
+        </article>
+        <!-- Position 5: Chimanimani Compute Engineering -->
+        <article class="career-card crosshair-corner">
+          <div class="career-header">
+            <span class="division-badge badge-chim">CHIMANIMANI TECHNOLOGIES // SOVEREIGN COMPUTE</span>
+            <span class="career-location">Lille · Paris · Amsterdam</span>
+          </div>
+          <h3>Principal Engineer — Soevereine Rekeninfrastructuur</h3>
+          <p class="career-desc">
+            Engineering van GPU-clusters met hoge dichtheid, deterministische quant-onderzoeksomgevingen en robotica-edge-computing. Vermogen op rackschaal, inter-campus glasvezel en industrieel koelingsontwerp voor soevereine AI-workloads.
+          </p>
+          <ul class="career-tags">
+            <li>GPU-clusters</li>
+            <li>Industrieel vermogen</li>
+            <li>Glasvezeltopologie</li>
+            <li>Soevereine AI</li>
+          </ul>
+          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('compute', 'Candidature : Principal Engineer Sovereign Compute Infrastructure')">
             Postuler via Outlook ↗
           </button>
         </article>
