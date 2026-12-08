@@ -3385,8 +3385,8 @@
     .footer-contact-block { margin-top: 14px; display: flex; flex-direction: column; gap: 6px; }
     .footer-contact-hq { color: white; font-size: 12px; font-family: var(--font-mono); font-weight: 800; letter-spacing: .12em; }
     .footer-contact-row { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: .5rem; row-gap: .25rem; margin: 0; font-size: 12px; font-family: var(--font-mono); }
-    .footer-contact-row a { color: var(--brass-light); font-size: 12px; font-family: var(--font-mono); text-decoration: none; }
-    .footer-contact-row a:hover { color: var(--phosphor-bright); }
+    .footer-contact-row a, .footer-contact-block > a { color: var(--brass-light); font-size: 12px; font-family: var(--font-mono); text-decoration: none; }
+    .footer-contact-row a:hover, .footer-contact-block > a:hover { color: var(--phosphor-bright); }
     .footer-contact-row span { color: var(--brass-light); opacity: .55; }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
@@ -5536,13 +5536,15 @@
             <br>Three forces: Auban Technologies (information systems), Auban Advisory (transaction advisory) and Chimanimani Technologies (sovereign AI · Quant · Robotics compute).</p>
                               <div class="footer-contact-block">
             <strong class="footer-contact-hq">LILLE</strong>
-            <p class="footer-contact-row">
-              <a href="mailto:info@auban.fr">✉ info@auban.fr</a>
-              <span aria-hidden="true">·</span>
+            <a href="mailto:info@auban.fr">✉ info@auban.fr</a>
+            <div class="footer-contact-row">
               <a href="tel:+33758585705">☎ +33 7 58 58 57 05</a>
-              <span aria-hidden="true">·</span>
+              <span>· France</span>
+            </div>
+            <div class="footer-contact-row">
               <a href="tel:+393484118834">☎ +39 348 411 8834</a>
-            </p>
+              <span>· Italy</span>
+            </div>
           </div>
         </div>
 
