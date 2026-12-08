@@ -2,15 +2,17 @@
 # AUBAN - OVHcloud Web Hosting Configuration (.htaccess)
 # ----------------------------------------------------------------------
 
-DirectoryIndex index.html
-
-# 1. Force HTTPS & Clean Language URLs
+# 1. Domain-aware root dispatch, HTTPS & Clean Language URLs
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # 0. auban.eu serves the English edition at its root (no redirect to auban.fr)
+  # auban.eu serves the English edition at its root
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
-  RewriteRule ^$ en.html [L,QSA]
+  RewriteRule ^$ en.html [L]
+
+  # auban.fr serves the French edition at its root
+  RewriteCond %{HTTP_HOST} !^(www\.)?auban\.eu$ [NC]
+  RewriteRule ^$ index.html [L]
 
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
