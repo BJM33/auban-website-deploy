@@ -7,6 +7,11 @@ DirectoryIndex index.html
 # 1. Force HTTPS & Clean Language URLs
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # 0. auban.eu serves the English edition at its root (no redirect to auban.fr)
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
+  RewriteRule ^$ en.html [L,QSA]
+
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 

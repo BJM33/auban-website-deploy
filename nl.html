@@ -3320,7 +3320,19 @@
       white-space: nowrap;
       font-weight: 700;
     }
-  </style>
+      /* AUBAN EDGE PLATFORM GRID */
+    .edge-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+    .edge-card { display:flex; flex-direction:column; gap:10px; padding:26px; border:1px solid rgba(163,230,53,.24); background:#2f3d22; border-radius:14px; }
+    .edge-card h3 { font-size:19px; color:var(--phosphor-bright); }
+    .edge-card p { font-size:14px; color:#cbd5ce; line-height:1.6; }
+    .edge-card .edge-status { margin-top:auto; font-family:var(--font-mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--brass-light); border:1px dashed rgba(197,168,108,.45); border-radius:999px; padding:6px 12px; width:fit-content; }
+    .edge-roadmap { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:26px; }
+    .edge-phase { border-left:3px solid var(--phosphor-bright); padding:4px 0 4px 16px; }
+    .edge-phase strong { display:block; font-family:var(--font-mono); font-size:11.5px; letter-spacing:.14em; color:var(--brass-light); }
+    .edge-phase p { font-size:13.5px; color:#cbd5ce; line-height:1.55; margin-top:6px; }
+    @media(max-width:900px) { .edge-grid,.edge-roadmap { grid-template-columns:1fr; } }
+
+</style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
 <body>
@@ -3376,6 +3388,7 @@
       <nav class="header-nav" aria-label="Hoofdnavigatie">
         <a href="#divisions" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technology</a>
         <a href="#divisions" class="nav-link nav-advisory" onclick="setScoperDivision('advisory')">Auban Advisory</a>
+        <a href="#edge-platform" class="nav-link nav-tech">Auban Edge</a>
         <a href="#bridge" class="nav-link">Operationele Brug</a>
         <a href="#careers" class="nav-link">Carrières</a>
         <a href="#partnerships" class="nav-link">Partnerschappen</a>
@@ -3402,6 +3415,7 @@
 
           <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGY : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
           <a href="#divisions" onclick="setScoperDivision('advisory')">AUBAN ADVISORY : CONSEIL CORPORATE &amp; TECH M&amp;A</a>
+          <a href="#edge-platform">Auban Edge: Producten &amp; Europees Platform</a>
           <a href="#bridge">Operationele Brug</a>
           <a href="#careers">Carrières &amp; Recrutement</a>
           <a href="#partnerships">Partenariats Stratégiques</a>
@@ -3865,6 +3879,69 @@
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- AUBAN EDGE: EUROPEES PLATFORM-AMBILTE -->
+  <section class="section-pad" id="edge-platform">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow eyebrow-brass"><span class="eyebrow-rule"></span>PRODUCTEN &amp; DIENSTEN // AUBAN EDGE</div>
+          <h2>Op weg naar het kritieke infrastructuurplatform van Europa.<br><span style="color:var(--ink-muted);">Van dienstverlening naar producten.</span></h2>
+        </div>
+        <p>Auban Edge zet de engineering van Auban Technology om in bruikbare producten: edge-beveiliging, Zero Trust-toegang, veerkrachtig DNS, contentlevering en bestuurde AI-inferentie. De route begint op soevereine partnerinfrastructuur en groeit naar een Europees netwerk onder controle van Auban.</p>
+      </div>
+
+      <div class="edge-grid">
+        <article class="edge-card">
+          <h3>Auban Shield</h3>
+          <p>DDoS-mitigatie, web application firewall (WAF) en bescherming van kritieke workloads. Adaptieve filtering, sectorspecifieke regels en continue supervisie in lijn met DORA / NIS2.</p>
+          <span class="edge-status">Beheerde dienst · 2026-2027</span>
+        </article>
+        <article class="edge-card">
+          <h3>Auban Access</h3>
+          <p>Zero Trust-toegang op applicatieniveau als vervanging van blootgestelde VPN's: geverifieerde identiteit, FIDO2, contextuele autorisatie en controleerbare logging.</p>
+          <span class="edge-status">Beheerde dienst · 2026-2027</span>
+        </article>
+        <article class="edge-card">
+          <h3>Auban DNS</h3>
+          <p>Veerkrachtig multi-provider DNS met automatische failover en zone-observability. Ontworpen om beschikbaarheid te behouden wanneer een registrar of regio uitvalt.</p>
+          <span class="edge-status">Beheerde dienst · 2026-2027</span>
+        </article>
+        <article class="edge-card">
+          <h3>Auban Edge CDN</h3>
+          <p>Regionale contentlevering en edge-caching voor kritieke sites en API's, met Europese residentie voor logs en verkeersgegevens.</p>
+          <span class="edge-status">Regionaal product · 2027-2028</span>
+        </article>
+        <article class="edge-card">
+          <h3>Auban AI Edge</h3>
+          <p>Gateway voor bestuurde AI-inferentie: modelbeheer, EU AI Act-waarborgen, traceerbaarheid van verzoeken en isolatie van klantdata.</p>
+          <span class="edge-status">Regionaal product · 2027-2028</span>
+        </article>
+        <article class="edge-card">
+          <h3>Auban Sovereign Vault</h3>
+          <p>Sovereign cloud-enclaves (SecNumCloud en EU-equivalenten), door de klant beheerde encryptie en bewijs van dataresidentie voor gereguleerde workloads.</p>
+          <span class="edge-status">Regionaal product · 2027-2028</span>
+        </article>
+      </div>
+
+      <div class="edge-roadmap">
+        <div class="edge-phase">
+          <strong>FASE 01 · 2026-2027 · FUNDAMENT</strong>
+          <p>Beheerde diensten op soevereine partnerinfrastructuur. Elk product wordt eerst in productie bewezen bij gereguleerde klanten.</p>
+        </div>
+        <div class="edge-phase">
+          <strong>FASE 02 · 2027-2028 · PRODUCT</strong>
+          <p>Geünificeerde Auban Edge-console, regionale edge-cache, gebruiksfacturatie en geverifieerde dienstverleners. Financiële en kritieke sectoren eerst.</p>
+        </div>
+        <div class="edge-phase">
+          <strong>FASE 03 · 2029+ · EUROPEES NETWERK</strong>
+          <p>Edge-aanwezigheid in meerdere EU-landen, soevereine anycast-routing en AI-inferentie dicht bij de data. Capaciteit afgestemd op gecontracteerde vraag.</p>
+        </div>
+      </div>
+
+      <p class="insight-note">Indicatieve roadmap per 8 december 2026. De Europese ambitie wordt gefinancierd door mandaten en gevalideerd klant per klant; geen netwerkcapaciteit wordt aangekondigd vóór geverifieerde uitrol.</p>
     </div>
   </section>
 
@@ -5213,7 +5290,7 @@
       </div>
 
       <div class="footer-bottom-strip">
-        <div>© 2026 Auban. Alle rechten voorbehouden. Transactions · Technology · Transformation.</div>
+        <div>© <span id="footer-year">2026</span> Auban. Alle rechten voorbehouden. Transactions · Technology · Transformation. · Laatst bijgewerkt: 8 december 2026</div>
         <div>Amsterdam · Brussel · Luxembourg · London · Paris · Lille · Europe</div>
       </div>
 
@@ -5933,5 +6010,32 @@
     // Check consent on DOM ready
     window.addEventListener('DOMContentLoaded', checkEuCookieConsent);
   </script>
+<script>document.addEventListener("DOMContentLoaded", function(){var y=document.getElementById("footer-year"); if(y){y.textContent=new Date().getFullYear();}});</script>
+<script>
+(function(){
+  var host = (location.hostname || '').toLowerCase();
+  if (host !== 'auban.eu' && host.slice(-8) !== 'auban.eu') return;
+  function fixText(s){ return s.split('@auban.fr').join('@auban.eu'); }
+  function fixNode(n){
+    if (n.nodeType === 3) {
+      if (n.nodeValue && n.nodeValue.indexOf('@auban.fr') !== -1) n.nodeValue = fixText(n.nodeValue);
+    } else if (n.nodeType === 1) {
+      var attrs = n.attributes;
+      if (attrs) { for (var i = 0; i < attrs.length; i++) { var a = attrs[i]; if (a.value && a.value.indexOf('@auban.fr') !== -1) a.value = fixText(a.value); } }
+    }
+  }
+  function walk(n){ fixNode(n); if (n.nodeType === 1) { for (var c = n.firstChild; c; c = c.nextSibling) walk(c); } }
+  function apply(){ if (document.body) walk(document.body); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply); else apply();
+  if (window.MutationObserver) {
+    new MutationObserver(function(muts){
+      muts.forEach(function(m){
+        if (m.type === 'attributes') { fixNode(m.target); }
+        else { m.addedNodes.forEach(function(n){ if (n.nodeType === 1 || n.nodeType === 3) walk(n); }); }
+      });
+    }).observe(document.documentElement, { childList: true, subtree: true, attributes: true });
+  }
+})();
+</script>
 </body>
 </html>
