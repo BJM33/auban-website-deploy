@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auban Technology | Cyber, cloud, data &amp; division Auban Advisory</title>
-  <meta name="description" content="Auban Technology conçoit, sécurise et exploite les systèmes critiques. Auban Advisory, sa division de conseil, éclaire les transactions et décisions stratégiques.">
+  <title>Auban Technologies | Cyber, cloud, data &amp; division Auban Advisory</title>
+  <meta name="description" content="Auban Technologies conçoit, sécurise et exploite les systèmes critiques. Auban Advisory, sa division de conseil, éclaire les transactions et décisions stratégiques.">
   <link rel="canonical" href="https://auban.fr/">
   <link rel="alternate" hreflang="fr" href="https://auban.fr/">
   <link rel="alternate" hreflang="en" href="https://auban.fr/en.html">
@@ -17,20 +17,20 @@
 
   <!-- OpenGraph Protocol -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Auban Technology">
+  <meta property="og:site_name" content="Auban Technologies">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:url" content="https://auban.fr/nl.html">
-  <meta property="og:title" content="Auban Technology | Ingénierie critique &amp; division Auban Advisory">
-  <meta property="og:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technology. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
+  <meta property="og:title" content="Auban Technologies | Ingénierie critique &amp; division Auban Advisory">
+  <meta property="og:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technologies. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
   <meta property="og:image" content="https://auban.fr/og-technology-v2.png">
   <meta property="og:image:width" content="1731">
   <meta property="og:image:height" content="909">
-  <meta property="og:image:alt" content="Auban Technology and its Auban Advisory division">
+  <meta property="og:image:alt" content="Auban Technologies and its Auban Advisory division">
 
   <!-- Twitter / X Card Protocol -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Auban Technology | Ingénierie critique &amp; division Auban Advisory">
-  <meta name="twitter:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technology. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
+  <meta name="twitter:title" content="Auban Technologies | Ingénierie critique &amp; division Auban Advisory">
+  <meta name="twitter:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technologies. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
   <meta name="twitter:image" content="https://auban.fr/og-technology-v2.png">
 
   <!-- Institutional Schema.org Structured Data -->
@@ -41,12 +41,12 @@
       {
         "@type": "Organization",
         "@id": "https://auban.fr/#organization",
-        "name": "Auban Technology",
+        "name": "Auban Technologies",
         "alternateName": "Auban",
         "url": "https://auban.fr/",
         "logo": "https://auban.fr/apple-touch-icon.png",
         "image": "https://auban.fr/og-technology-v2.png",
-        "description": "Auban Technology est la plateforme principale d'ingénierie cyber, cloud, data et opérations. Auban Advisory est sa division de conseil stratégique et de diligence technologique.",
+        "description": "Auban Technologies est la plateforme principale d'ingénierie cyber, cloud, data et opérations. Auban Advisory est sa division de conseil stratégique et de diligence technologique.",
         "email": "info@auban.fr",
         "telephone": "+33758585705",
         "address": [
@@ -91,14 +91,14 @@
         "department": {
           "@type": "Organization",
           "name": "Auban Advisory",
-          "description": "Strategic and technology transaction advisory division of Auban Technology."
+          "description": "Strategic and technology transaction advisory division of Auban Technologies."
         }
       },
       {
         "@type": "WebSite",
         "@id": "https://auban.fr/#website",
         "url": "https://auban.fr/",
-        "name": "Auban Technology",
+        "name": "Auban Technologies",
         "publisher": {
           "@id": "https://auban.fr/#organization"
         },
@@ -737,6 +737,8 @@
     }
 
     /* Dual Platform Cards in Hero */
+            .hero-subcard-chim { border-left: 3px solid var(--phosphor-bright); }
+    @media(max-width:900px) { .hero-tri-cards { grid-template-columns: 1fr; } }
     .hero-dual-cards {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -3332,6 +3334,13 @@
     .edge-phase p { font-size:13.5px; color:#cbd5ce; line-height:1.55; margin-top:6px; }
     @media(max-width:900px) { .edge-grid,.edge-roadmap { grid-template-columns:1fr; } }
 
+        .belief-stacked { display: block; }
+    .belief-badges-stacked { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 26px; }
+    .belief-badges-stacked .belief-badge-item { flex-direction: column; gap: 10px; align-items: flex-start; padding: 18px; border: 1px solid rgba(163,230,53,.16); border-radius: 12px; background: rgba(45,57,30,.65); }
+    .belief-badges-stacked .belief-badge-item strong { font-size: 16px; }
+    .belief-badges-stacked .belief-badge-item span { font-size: 13px; line-height: 1.5; }
+    .belief-badges-stacked .badge-glyph { min-width: 54px; height: 30px; padding: 0 8px; }
+    @media(max-width:900px) { .belief-badges-stacked { grid-template-columns: 1fr; } }
     .chimanimani-strip { background: linear-gradient(135deg, #2f3d22 0%, #3c4b2b 60%, #2d391e 100%); border-bottom: 1px solid rgba(163,230,53,.25); }
         .synonym-mark { display: inline; font-style: italic; font-weight: 700; color: var(--phosphor-bright); font-size: 13px; }
     .chimanimani-note { margin-top: 16px; padding: 16px 18px; border-left: 3px solid var(--phosphor-bright); background: rgba(45,57,30,.75); border-radius: 0 12px 12px 0; }
@@ -3340,6 +3349,9 @@
     .chimanimani-note p strong { display: inline; color: #f1f5f2; font-family: inherit; letter-spacing: normal; text-transform: none; font-size: inherit; }
     .badge-glyph-chim { color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); background: #243018; }
     @media(max-width:900px) { .chimanimani-note { padding: 14px; } }
+    .hero-dual-cards.hero-tri-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hero-subcard-chim { border-left: 3px solid var(--phosphor-bright); }
+    @media(max-width:900px) { .hero-dual-cards.hero-tri-cards { grid-template-columns: 1fr; } }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3352,7 +3364,7 @@
   <div class="top-command-ribbon">
     <div class="container command-ribbon-inner">
       <div class="ribbon-unit">
-        <span class="ribbon-kicker kicker-tech">AUBAN TECHNOLOGY</span>
+        <span class="ribbon-kicker kicker-tech">AUBAN TECHNOLOGIES</span>
         <span class="ribbon-desc">CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
       </div>
       <div class="ribbon-sep">┃</div>
@@ -3388,13 +3400,13 @@
 
           <div class="brand-text-block">
             <span class="brand-text-title">AUBAN</span>
-            <span class="brand-text-sub">TECHNOLOGY · DIVISION ADVISORY</span>
+            <span class="brand-text-sub">TECHNOLOGIES · ADVISORY · COMPUTE</span>
           </div>
         </a>
       </div>
 
       <nav class="header-nav" aria-label="Hoofdnavigatie">
-        <a href="#divisions" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technology</a>
+        <a href="#divisions" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technologies</a>
         <a href="#divisions" class="nav-link nav-advisory" onclick="setScoperDivision('advisory')">Auban Advisory</a>
         <a href="#edge-platform" class="nav-link nav-tech">Auban Edge</a>
         <a href="#bridge" class="nav-link">Operationele Brug</a>
@@ -3414,7 +3426,7 @@
         <summary>Menu</summary>
         <nav class="mobile-nav-panel" aria-label="Mobiele navigatie">
 
-          <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGY : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
+          <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
           <a href="#divisions" onclick="setScoperDivision('advisory')">AUBAN ADVISORY : CONSEIL CORPORATE &amp; TECH M&amp;A</a>
           <a href="#edge-platform">Auban Edge: Producten &amp; Europees Platform</a>
           <a href="#bridge">Operationele Brug</a>
@@ -3441,7 +3453,7 @@
         <div class="hero-pill-cluster">
           <span class="hero-pill hero-pill-tech">
             <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
-            AUBAN TECHNOLOGY
+            AUBAN TECHNOLOGIES
           </span>
           <span class="hero-pill hero-pill-advisory">
             <span class="pulse-dot" style="color:var(--brass-light);"></span>
@@ -3452,29 +3464,34 @@
           </span>
         </div>
 
-        <h1>Auban Technology.<br><span class="highlight-military">Décider, bâtir, protéger.</span></h1>
+        <h1>Auban Technologies.<br><span class="highlight-military">Décider, bâtir, protéger.</span></h1>
 
-        <p class="hero-lead"><strong>Auban Technology</strong> conçoit, sécurise et exploite les systèmes critiques, du cloud à la cyberdéfense et à la data. <strong>Auban Advisory</strong>, sa division de conseil, éclaire les transactions, les risques et les choix de gouvernance qui orientent cette ingénierie.</p>
+        <p class="hero-lead"><strong>Auban Technologies</strong> conçoit, sécurise et exploite les systèmes critiques, du cloud à la cyberdéfense et à la data. <strong>Auban Advisory</strong>, sa division de conseil, éclaire les transactions, les risques et les choix de gouvernance qui orientent cette ingénierie.</p>
 
         <div class="hero-actions">
           <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology')">
-            Zet Auban Technology in (Cyber &amp; Ops) ↗ Outlook
+            Zet Auban Technologies in (Cyber &amp; Ops) ↗ Outlook
           </button>
           <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory')">
             Auban Advisory Mandaat (Tech Strategie &amp; M&amp;A) ↗ Outlook
           </button>
         </div>
 
-        <div class="hero-dual-cards">
+        <div class="hero-dual-cards hero-tri-cards">
           <div class="hero-subcard hero-subcard-tech">
-            <span class="hero-subcard-kicker text-phosphor">AUBAN TECHNOLOGY</span>
-            <strong>CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</strong>
-            <p>Architecture de sécurité, plateformes cloud résilientes, ingénierie data et opérations IA, avec une responsabilité claire sur la mise en œuvre et les contrôles.</p>
+            <span class="hero-subcard-kicker text-phosphor">AUBAN TECHNOLOGIES</span>
+            <strong>INFORMATION SYSTEMS</strong>
+            <p>Cyber Defence · Cloud · Data &amp; IA · Ops &amp; Veerkracht — kritieke systemen ontwerpen, beveiligen en exploiteren.</p>
           </div>
           <div class="hero-subcard hero-subcard-advisory">
             <span class="hero-subcard-kicker text-brass">AUBAN ADVISORY</span>
-            <strong>STRATEGISCH ADVIES · TECH M&amp;A · DUE DILIGENCE</strong>
-            <p>Conseil aux dirigeants et investisseurs : diligence technologique avant acquisition, plan de séparation, évaluation des actifs numériques et cartographie des risques réglementaires.</p>
+            <strong>TRANSACTION ADVISORY</strong>
+            <p>M&amp;A · Transacties · Corporate Finance · Diligence &amp; Compliance — beslissingen verlichten en waarde veiligstellen.</p>
+          </div>
+          <div class="hero-subcard hero-subcard-chim">
+            <span class="hero-subcard-kicker text-phosphor">CHIMANIMANI TECHNOLOGIES</span>
+            <strong>SOVEREIGN COMPUTE</strong>
+            <p>Sovereign AI · Quant · Robotica-rekenkracht — racks met hoge dichtheid, inter-campus glasvezel en industriële vermogensklasse.</p>
           </div>
         </div>
       </div>
@@ -3483,7 +3500,7 @@
       <div class="execution-visual-box crosshair-corner" id="visualContainer">
         <div class="visual-topbar">
           <div class="visual-topbar-left">
-            <span>◆ AUBAN TECHNOLOGY // ADVISORY DIVISION</span>
+            <span>◆ AUBAN TECHNOLOGIES // ADVISORY DIVISION</span>
           </div>
           <div class="visual-topbar-right">
             <span class="pulse-dot" style="color:var(--phosphor-bright);"></span>
@@ -3493,7 +3510,7 @@
 
         <div class="visual-mode-tabs" role="tablist">
           <button type="button" class="visual-mode-tab active" data-mode="dual">01. Geïntegreerd Model</button>
-          <button type="button" class="visual-mode-tab tab-tech" data-mode="technology">02. Auban Technology (Cyber / Ops)</button>
+          <button type="button" class="visual-mode-tab tab-tech" data-mode="technology">02. Auban Technologies (Cyber / Ops)</button>
           <button type="button" class="visual-mode-tab" data-mode="advisory">03. Auban Advisory (M&amp;A)</button>
           <button type="button" class="visual-mode-tab tab-tech" data-mode="evidence">04. Aude Bewijsvoering (Audit)</button>
         </div>
@@ -3596,7 +3613,7 @@
         <div class="diag-badge diag-bottom">
           <div class="diag-icon text-phosphor">🛡️</div>
           <div>
-            <strong id="diagBottomTitle">Auban Technology : Cyber Defence · Cloud · Data &amp; IA · Ops</strong>
+            <strong id="diagBottomTitle">Auban Technologies : Cyber Defence · Cloud · Data &amp; IA · Ops</strong>
             <span id="diagBottomSub">Zero Trust, Soevereine Cloud, LLMOps &amp; Continue Veerkracht</span>
           </div>
         </div>
@@ -3625,7 +3642,7 @@
 
   <!-- CONVICTION STRIP -->
   <section class="belief-strip chimanimani-strip">
-    <div class="container belief-inner">
+    <div class="container belief-inner belief-stacked">
       <div class="belief-headline">
         <span>AUBAN // DRIE INGENIEURSKRACHTEN</span>
         <p>Informatiesystemen. Transactieadvies. Soevereine rekenkracht.</p>
@@ -3634,7 +3651,7 @@
           <p>De industriële pijler van de groep: een soeverein rekenplatform voor AI, kwantitatief onderzoek en robotica — racks met hoge dichtheid, dedicated inter-campus glasvezel en industriële vermogensengineering. Waar onderzoek de voorsprong creëert, maakt Chimanimani Technologies deze schaalbaar.</p>
         </div>
       </div>
-      <div class="belief-badges">
+      <div class="belief-badges belief-badges-stacked">
         <div class="belief-badge-item">
           <div class="badge-glyph badge-glyph-tech">IS</div>
           <div>
@@ -3680,18 +3697,18 @@
             <span class="eyebrow-rule"></span>
             COMMERCIËLE ARCHITECTUUR
           </div>
-          <h2>Auban Technology en première ligne.<br><span style="color:var(--ink-muted);">Auban Advisory pour éclairer les décisions.</span></h2>
+          <h2>Auban Technologies en première ligne.<br><span style="color:var(--ink-muted);">Auban Advisory pour éclairer les décisions.</span></h2>
         </div>
-        <p>Auban Technology porte l'architecture, la sécurité et les opérations. Sa division Auban Advisory apporte la diligence technologique et le conseil stratégique aux dirigeants et investisseurs. Les deux équipes partagent une même trajectoire de décision et de mise en œuvre.</p>
+        <p>Auban Technologies porte l'architecture, la sécurité et les opérations. Sa division Auban Advisory apporte la diligence technologique et le conseil stratégique aux dirigeants et investisseurs. Les deux équipes partagent une même trajectoire de décision et de mise en œuvre.</p>
       </div>
 
       <div class="dual-division-grid">
         <!-- DIVISION 1: AUBAN ADVISORY -->
         <article class="division-card card-tech crosshair-corner">
           <div>
-            <span class="division-badge badge-phosphor">PLATEFORME PRINCIPALE // AUBAN TECHNOLOGY</span>
-            <h3>Auban Technology</h3>
-            <div class="division-tagline">AUBAN TECHNOLOGY : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</div>
+            <span class="division-badge badge-phosphor">PLATEFORME PRINCIPALE // AUBAN TECHNOLOGIES</span>
+            <h3>Auban Technologies</h3>
+            <div class="division-tagline">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</div>
             <p class="division-desc">
               Wij ontwerpen, moderniseren en beheren de bedrijfskritieke systemen waarvan bedrijfswaarde afhangt: Zero Trust-cyberbeveiliging, soevereine cloud, beheerste AI en 24/7 continu beheer.
             </p>
@@ -3742,7 +3759,7 @@
                 <span class="blueprint-badge badge-tech-stream">MILITAIRE ZERO TRUST STANDAARD</span>
               </div>
               <div class="blueprint-media-banner">
-                <img src="assets/zerotrust-defense.webp" alt="Zero Trust-architectuur en soevereine SOC-supervisie Auban Technology" width="1672" height="941" loading="lazy" class="blueprint-picture">
+                <img src="assets/zerotrust-defense.webp" alt="Zero Trust-architectuur en soevereine SOC-supervisie Auban Technologies" width="1672" height="941" loading="lazy" class="blueprint-picture">
                 <div class="blueprint-picture-caption">
                   <span class="caption-tag caption-tag-tech">ZERO TRUST MATRIX</span>
                   <span>Soevereine SOC-monitoring, dynamische micro-segmentatie en militaire cyberweerbaarheid</span>
@@ -3775,12 +3792,12 @@
           <div class="division-card-footer">
             <span class="buyers-label">Gesprekspartners: CIO's · CTO's · CISO's · COO's</span>
             <a href="#cadrage" class="btn btn-phosphor" onclick="setScoperDivision('tech')">
-              Zet Auban Technology in →
+              Zet Auban Technologies in →
             </a>
           </div>
         </article>
 
-        <!-- DIVISION 2: AUBAN TECHNOLOGY -->
+        <!-- DIVISION 2: AUBAN TECHNOLOGIES -->
         <article class="division-card card-advisory crosshair-corner">
           <div>
             <span class="division-badge badge-brass">DIVISION CONSEIL // AUBAN ADVISORY</span>
@@ -3895,7 +3912,7 @@
           <div class="eyebrow eyebrow-brass"><span class="eyebrow-rule"></span>PRODUCTEN &amp; DIENSTEN // AUBAN EDGE</div>
           <h2>Op weg naar het kritieke infrastructuurplatform van Europa.<br><span style="color:var(--ink-muted);">Van dienstverlening naar producten.</span></h2>
         </div>
-        <p>Auban Edge zet de engineering van Auban Technology om in bruikbare producten: edge-beveiliging, Zero Trust-toegang, veerkrachtig DNS, contentlevering en bestuurde AI-inferentie. De route begint op soevereine partnerinfrastructuur en groeit naar een Europees netwerk onder controle van Auban.</p>
+        <p>Auban Edge zet de engineering van Auban Technologies om in bruikbare producten: edge-beveiliging, Zero Trust-toegang, veerkrachtig DNS, contentlevering en bestuurde AI-inferentie. De route begint op soevereine partnerinfrastructuur en groeit naar een Europees netwerk onder controle van Auban.</p>
       </div>
 
       <div class="edge-grid">
@@ -3961,7 +3978,7 @@
           </div>
           <h2 style="color:white;">L'ingénierie en première ligne.<br><span class="highlight-military">Le conseil au service des décisions.</span></h2>
         </div>
-        <p style="color:#9cb0a0;">Auban Technology conduit la conception, la sécurisation et l'exploitation. Sa division Auban Advisory intervient sur les transactions, la gouvernance et les arbitrages qui définissent la bonne trajectoire technique.</p>
+        <p style="color:#9cb0a0;">Auban Technologies conduit la conception, la sécurisation et l'exploitation. Sa division Auban Advisory intervient sur les transactions, la gouvernance et les arbitrages qui définissent la bonne trajectoire technique.</p>
       </div>
 
       <div class="bridge-cards-grid">
@@ -4023,7 +4040,7 @@
         <div class="diagram-head">
           <div class="diagram-head-left">
             <span class="diagram-kicker">GEÏNTEGREERDE OPERATIONELE ARCHITECTUUR</span>
-            <h3>Auban Technology : de l'ingénierie à la résilience, avec l'appui d'Auban Advisory</h3>
+            <h3>Auban Technologies : de l'ingénierie à la résilience, avec l'appui d'Auban Advisory</h3>
           </div>
           <span class="diagram-pill">VLEKKELOZE OVERDRACHT</span>
         </div>
@@ -4032,7 +4049,7 @@
           <!-- Column 1: Advisory Stream -->
           <div class="pipeline-column stream-tech">
             <div class="pipeline-header">
-              <span class="stream-badge badge-tech-stream">AUBAN TECHNOLOGY</span>
+              <span class="stream-badge badge-tech-stream">AUBAN TECHNOLOGIES</span>
               <h4>ENGINEERING &amp; KRITIEKE DEFENSIE</h4>
             </div>
             <div class="pipeline-nodes">
@@ -4100,7 +4117,7 @@
             </div>
           </div>
         </div>
-        <figcaption class="diagram-footer-caption"><span>◆ Trajectoire intégrée :</span> Auban Technology pilote la mise en œuvre. Sa division Auban Advisory transmet les constats de diligence et les décisions de gouvernance au carnet d'ingénierie.</figcaption>
+        <figcaption class="diagram-footer-caption"><span>◆ Trajectoire intégrée :</span> Auban Technologies pilote la mise en œuvre. Sa division Auban Advisory transmet les constats de diligence et les décisions de gouvernance au carnet d'ingénierie.</figcaption>
       </figure>
     </div>
   </section>
@@ -4304,7 +4321,7 @@
       </div>
 
       <div class="package-tabs">
-        <button type="button" class="pkg-tab-btn active tab-pkg-tech" data-pkg="tech">Auban Technology : Cyber Defence · Cloud · Data &amp; IA · Ops</button>
+        <button type="button" class="pkg-tab-btn active tab-pkg-tech" data-pkg="tech">Auban Technologies : Cyber Defence · Cloud · Data &amp; IA · Ops</button>
         <button type="button" class="pkg-tab-btn tab-pkg-adv" data-pkg="advisory">Auban Advisory : M&amp;A · Transacties · Corporate Finance</button>
       </div>
 
@@ -4687,7 +4704,7 @@
           <span class="scoper-step-title">02. PRIMAIRE DIVISIE</span>
           <div class="scoper-options-grid">
             <button type="button" class="scoper-btn active" data-step="division" data-val="technology">
-              <strong>Auban Technology</strong>
+              <strong>Auban Technologies</strong>
               <span>CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
             </button>
             <button type="button" class="scoper-btn" data-step="division" data-val="advisory">
@@ -4743,7 +4760,7 @@
         <div class="scoper-summary-tray">
           <div class="summary-text-block">
             <strong>Samenvatting van uw oriëntatie</strong>
-            <p id="scoperSummaryText">Mandat : Cybersecurity &amp; Operationele Veerkracht · Division : Auban Technology · Profil : ETI / Mid-Market · Horizon : Urgent (&lt;30j)</p>
+            <p id="scoperSummaryText">Mandat : Cybersecurity &amp; Operationele Veerkracht · Division : Auban Technologies · Profil : ETI / Mid-Market · Horizon : Urgent (&lt;30j)</p>
           </div>
           <a href="mailto:info@auban.fr?subject=Demande%20de%20cadrage%20Auban&body=Bonjour%20%C3%A0%20l%27%C3%A9quipe%20Auban," id="scoperMailtoBtn" class="btn btn-brass">
             Verzend vertrouwelijk brief →
@@ -4772,8 +4789,8 @@
 
       <div class="faq-grid">
         <div class="faq-card">
-          <h4>Quel est le rôle d'Auban Advisory au sein d'Auban Technology ?</h4>
-          <p>Auban Technology est la plateforme principale : ses équipes conçoivent, sécurisent et exploitent les systèmes critiques. Auban Advisory est sa division de conseil. Elle accompagne les dirigeants et investisseurs sur les transactions, la diligence technologique et la gouvernance, puis transmet ses constats aux équipes d'ingénierie.</p>
+          <h4>Quel est le rôle d'Auban Advisory au sein d'Auban Technologies ?</h4>
+          <p>Auban Technologies est la plateforme principale : ses équipes conçoivent, sécurisent et exploitent les systèmes critiques. Auban Advisory est sa division de conseil. Elle accompagne les dirigeants et investisseurs sur les transactions, la diligence technologique et la gouvernance, puis transmet ses constats aux équipes d'ingénierie.</p>
         </div>
 
         <div class="faq-card">
@@ -4832,7 +4849,7 @@
         <!-- Position 1: Advisory Lead -->
         <article class="career-card crosshair-corner">
           <div class="career-header">
-            <span class="division-badge badge-tech">AUBAN TECHNOLOGY // CYBER DEFENCE</span>
+            <span class="division-badge badge-tech">AUBAN TECHNOLOGIES // CYBER DEFENCE</span>
             <span class="career-location">Luxembourg · Paris · Bruxelles</span>
           </div>
           <h3>Engagement Director — Cyber Defence &amp; DORA / NIS2 Veerkracht</h3>
@@ -4874,7 +4891,7 @@
         <!-- Position 3: Sovereign Cloud Architect -->
         <article class="career-card crosshair-corner">
           <div class="career-header">
-            <span class="division-badge badge-tech">AUBAN TECHNOLOGY // DIGITAL CORE</span>
+            <span class="division-badge badge-tech">AUBAN TECHNOLOGIES // DIGITAL CORE</span>
             <span class="career-location">Amsterdam · Lille · Paris</span>
           </div>
           <h3>Lead Architect — Soevereine Cloud &amp; Core Modernisering</h3>
@@ -5075,9 +5092,9 @@
                   <option value="advisory_dd">[Auban Advisory] Tech &amp; Cyber Due Diligence Pré-Acquisition</option>
                   <option value="advisory_carveout">[Auban Advisory] Carve-Out SI &amp; Séparation d'Actifs</option>
                   <option value="advisory_dora">[Auban Advisory] Conformité Réglementaire DORA / NIS2</option>
-                  <option value="tech_cyber" selected>[Auban Technology] Cyber Defence Zero Trust &amp; Résilience</option>
-                  <option value="tech_cloud">[Auban Technology] Sovereign Cloud &amp; Digital Core</option>
-                  <option value="tech_ops">[Auban Technology] Maintien en Condition Opérationnelle 24/7</option>
+                  <option value="tech_cyber" selected>[Auban Technologies] Cyber Defence Zero Trust &amp; Résilience</option>
+                  <option value="tech_cloud">[Auban Technologies] Sovereign Cloud &amp; Digital Core</option>
+                  <option value="tech_ops">[Auban Technologies] Maintien en Condition Opérationnelle 24/7</option>
                   <option value="integrated">[Programme Intégré] Advisory Corporate + Technology Squad</option>
                   <option value="partnership">[Partenariat] Alliance Stratégique &amp; Écosystème</option>
                   <option value="careers">[Carrières] Candidature &amp; Talents STEM</option>
@@ -5133,7 +5150,7 @@
               <a href="mailto:advisory@auban.fr" class="channel-val text-brass">advisory@auban.fr</a>
             </div>
             <div class="channel-item">
-              <span class="channel-label">AUBAN TECHNOLOGY :</span>
+              <span class="channel-label">AUBAN TECHNOLOGIES :</span>
               <a href="mailto:technology@auban.fr" class="channel-val text-phosphor">technology@auban.fr</a>
             </div>
             <div class="channel-item">
@@ -5244,14 +5261,14 @@
           <h4>AUBAN</h4>
           <p>
             Technology · Advisory · Résilience.
-            <br>Auban Technology réunit l'ingénierie critique et sa division de conseil Auban Advisory.</p>
+            <br>Auban Technologies réunit l'ingénierie critique et sa division de conseil Auban Advisory.</p>
           <p style="color:var(--brass-light); font-size:12px; font-family:var(--font-mono); margin-top:12px;">
             Amsterdam · Brussel · Luxembourg · London · Paris · Lille
           </p>
         </div>
 
         <div class="footer-col">
-          <h5>Auban Technology</h5>
+          <h5>Auban Technologies</h5>
           <span style="display:block; font-family:var(--font-mono); font-size:10px; color:var(--phosphor-bright); margin-bottom:12px; font-weight:750;">CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
           <div class="footer-links">
             <a href="#divisions">Cybersécurité Zero Trust &amp; Cyber Defence</a>
@@ -5328,7 +5345,7 @@
         status: "TACTICAL READINESS : ACTIVE",
         topTitle: "Auban Advisory : M&A · Transactions · Corporate Finance",
         topSub: "M&A, Tech Diligence & Corporate Finance",
-        bottomTitle: "Auban Technology : Cyber Defence · Cloud · Data & IA · Ops",
+        bottomTitle: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
         bottomSub: "Zero Trust Cyberbeveiliging, Soevereine Cloud & 24/7 SRE"
       },
       advisory: {
@@ -5492,7 +5509,7 @@
     // 4. Interactive Scoper Engine
     const scoperState = {
       mandate: "Cybersécurité & Résilience",
-      division: "Auban Technology : Cyber Defence · Cloud · Data & IA · Ops",
+      division: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
       size: "Middelgrote Onderneming (€50M - €1Mrd)",
       time: "Spoed (< 30 dagen)"
     };
@@ -5507,8 +5524,8 @@
     };
     const divisionMap = {
       advisory: "Auban Advisory : M&A · Transactions · Corporate Finance",
-      technology: "Auban Technology : Cyber Defence · Cloud · Data & IA · Ops",
-      integrated: "Geïntegreerd Programma (Auban Advisory + Auban Technology)"
+      technology: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
+      integrated: "Geïntegreerd Programma (Auban Advisory + Auban Technologies)"
     };
     const sizeMap = {
       mid: "Middelgrote Onderneming (€50M - €1Mrd)",
@@ -5648,13 +5665,13 @@
         box.classList.add('mode-tech');
         badge.className = 'division-badge badge-tech';
         badge.textContent = 'AUBAN TECHNOLOGY';
-        title.textContent = 'Auban Technology // Squad Cyber Defence & Ops';
+        title.textContent = 'Auban Technologies // Squad Cyber Defence & Ops';
         sub.textContent = 'Cyber Defence Zero Trust, Sovereign Cloud, Data & IA, MCO 24/7.';
         
         const toEmail = 'technology@auban.fr';
-        const subjText = customSubject || '[Auban Technology] Mobilisation Squad Cyber Defence & Ops';
+        const subjText = customSubject || '[Auban Technologies] Mobilisation Squad Cyber Defence & Ops';
         const bodyText = [
-          "À l'attention du Commandement Auban Technology,",
+          "À l'attention du Commandement Auban Technologies,",
           "",
           "- Organisation : [Nom de l'entreprise ou institution]",
           "- Périmètre d'intervention : [Cyber Defence / Sovereign Cloud / Modernisation Core / LLMOps / MCO 24/7]",
