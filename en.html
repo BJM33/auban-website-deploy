@@ -3365,6 +3365,21 @@
     .hero-pill-chim { border-color: rgba(163,230,53,.4); color: var(--phosphor-bright); }
     .stream-chim { border-color: rgba(163,230,53,.4); }
     .dual-division-grid.tri-division-grid { grid-template-columns: 1fr !important; }
+    .force-note { margin-top: 10px; padding: 12px 14px; border-left: 3px solid var(--phosphor-bright); background: rgba(45,57,30,.65); border-radius: 0 10px 10px 0; }
+    .force-note strong { display: block; color: var(--phosphor-bright); font-size: 11.5px; font-family: var(--font-mono); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+    .force-note p { font-size: 13px; line-height: 1.55; color: #cbd5ce; margin: 0; }
+    .badge-glyph { width: auto; min-width: 44px; padding: 0 8px; white-space: nowrap; }
+    .belief-badges-stacked .belief-badge-item { align-items: stretch; }
+    .belief-badges-stacked .belief-badge-item > div:last-child { display: flex; flex-direction: column; gap: 10px; height: 100%; }
+    .belief-badges-stacked .force-note { margin-top: auto; }
+    .belief-badges-stacked { align-items: stretch; }
+    @media(max-width:900px) { .force-note p { font-size: 12.5px; } }
+    @media(max-width:900px) {
+      .hero-pill-cluster { flex-wrap: wrap; }
+      .hero-pill { max-width: 100%; overflow-wrap: anywhere; }
+      .package-tabs { flex-wrap: wrap; }
+      .pkg-tab-btn { white-space: normal; max-width: 100%; }
+    }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3670,10 +3685,6 @@
       <div class="belief-headline">
         <span>AUBAN // THREE FORCES OF ENGINEERING</span>
         <p>Information systems. Transaction advisory. Sovereign compute.</p>
-        <div class="chimanimani-note">
-          <strong>Chimanimani Technologies // The compute force</strong>
-          <p>The group's industrial pillar: a sovereign compute platform for AI, quantitative research and robotics — high-density racks, dedicated inter-campus fibre and industrial power engineering. Where research creates the edge, Chimanimani Technologies makes it scalable.</p>
-        </div>
       </div>
       <div class="belief-badges belief-badges-stacked">
         <div class="belief-badge-item">
@@ -3681,6 +3692,10 @@
           <div>
             <strong>Auban Technologies</strong>
             <span>Cyber Defence · Cloud · Data &amp; AI · Ops &amp; Resilience</span>
+            <div class="force-note">
+              <strong>The information systems force</strong>
+              <p>The group's engineering pillar: Zero Trust cyber architecture, sovereign cloud, governed data &amp; AI and continuous operations — clear accountability over critical systems.</p>
+            </div>
           </div>
         </div>
         <div class="belief-badge-item">
@@ -3688,6 +3703,10 @@
           <div>
             <strong>Auban Advisory</strong>
             <span>M&amp;A · Transactions · Corporate Finance · Diligence &amp; Compliance</span>
+            <div class="force-note">
+              <strong>The advisory force</strong>
+              <p>The group's decision pillar: technology diligence, transaction arbitration and regulatory governance — illuminating choices for executives and investors.</p>
+            </div>
           </div>
         </div>
         <div class="belief-badge-item">
@@ -3695,6 +3714,10 @@
           <div>
             <strong>Chimanimani Technologies</strong>
             <span>Sovereign AI · Quant · Robotics compute</span>
+            <div class="force-note">
+              <strong>The compute force</strong>
+              <p>The group's industrial pillar: a sovereign compute platform for AI, quantitative research and robotics — high-density racks, inter-campus fibre and industrial power.</p>
+            </div>
           </div>
         </div>
       </div>
