@@ -3352,6 +3352,13 @@
     .hero-dual-cards.hero-tri-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .hero-subcard-chim { border-left: 3px solid var(--phosphor-bright); }
     @media(max-width:900px) { .hero-dual-cards.hero-tri-cards { grid-template-columns: 1fr; } }
+    .card-chim { border-top: 4px solid var(--phosphor-bright); }
+    .badge-chim { background: #243018; color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
+    .tagline-chim { color: var(--phosphor-bright) !important; }
+    .blueprint-kicker-chim { color: var(--phosphor-bright); }
+    .badge-chim-stream { color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
+    .caption-tag-chim { background: #243018; color: var(--phosphor-bright); }
+    .layer-num-chim { color: var(--phosphor-bright); }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3702,7 +3709,7 @@
         <p>Auban Technologies carries architecture, security and operations. Its Auban Advisory division brings technology diligence and strategic counsel to executives and investors. Both teams share a single trajectory from decision to implementation.</p>
       </div>
 
-      <div class="dual-division-grid">
+      <div class="dual-division-grid tri-division-grid">
         <!-- DIVISION 1: AUBAN ADVISORY -->
         <article class="division-card card-tech crosshair-corner">
           <div>
@@ -3897,6 +3904,91 @@
             <span class="buyers-label">Key Stakeholders: Boards · CEOs · PE Partners · CFOs</span>
             <a href="#cadrage" class="btn btn-brass" onclick="setScoperDivision('advisory')">
               Consult Auban Advisory →
+            </a>
+          </div>
+        </article>
+        <!-- DIVISION 3: CHIMANIMANI TECHNOLOGIES -->
+        <article class="division-card card-chim crosshair-corner">
+          <div>
+            <span class="division-badge badge-chim">INDUSTRIAL COMPUTE FORCE // CHIMANIMANI TECHNOLOGIES</span>
+            <h3>Chimanimani Technologies</h3>
+            <div class="division-tagline tagline-chim">CHIMANIMANI TECHNOLOGIES : SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</div>
+            <p class="division-desc">
+              The group's sovereign compute force. Chimanimani Technologies engineers industrial-scale compute capacity for AI training and inference, quantitative research and robotics — high-density GPU racks, dedicated inter-campus fibre and industrial power engineering, structured as independent investment gates.
+            </p>
+
+            <div class="service-pillars-list">
+              <div class="pillar-item">
+                <span class="pillar-bullet">01</span>
+                <div>
+                  <strong>Sovereign AI Compute</strong>
+                  <p>High-density GPU clusters engineered for AI training and inference, with sovereign data residency and governed model workloads.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">02</span>
+                <div>
+                  <strong>Quantitative Research Compute</strong>
+                  <p>Deterministic, low-latency research environments for quantitative modelling, backtesting and simulation at scale.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">03</span>
+                <div>
+                  <strong>Robotics &amp; Edge Compute</strong>
+                  <p>Edge and industrial compute for robotics workloads, real-time control loops and physical-world AI integration.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">04</span>
+                <div>
+                  <strong>Industrial Power &amp; Cooling Engineering</strong>
+                  <p>Rack-scale power design, industrial cooling engineering and inter-campus fibre topology engineered for continuous load.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technical-blueprint-card crosshair-corner">
+              <div class="blueprint-header">
+                <span class="blueprint-kicker blueprint-kicker-chim">BLUEPRINT // SOVEREIGN COMPUTE CAMPUS</span>
+                <span class="blueprint-badge badge-chim-stream">INDUSTRIAL-GRADE COMPUTE ENGINEERING</span>
+              </div>
+              <div class="blueprint-media-banner">
+                <img src="assets/sovereign-datacenter-vault.webp" alt="Sovereign compute campus with high-density racks and industrial power engineering for Chimanimani Technologies" width="1672" height="941" loading="lazy" class="blueprint-picture">
+                <div class="blueprint-picture-caption">
+                  <span class="caption-tag caption-tag-chim">SOVEREIGN COMPUTE CAMPUS</span>
+                  <span>High-density racks, inter-campus fibre and industrial-grade power engineering</span>
+                </div>
+              </div>
+              <div class="defense-layers-grid">
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 01 // RACK</div>
+                  <strong>High-Density GPU Racks</strong>
+                  <p>Rack-scale engineering for AI training, inference and research workloads.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 02 // FIBRE</div>
+                  <strong>Inter-Campus Fibre Mesh</strong>
+                  <p>Dedicated fibre topology connecting multi-site compute campuses.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 03 // POWER</div>
+                  <strong>Industrial Power Engineering</strong>
+                  <p>Industrial-class power capacity, redundancy and cooling design.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 04 // SCALE</div>
+                  <strong>Independent Investment Gates</strong>
+                  <p>Multi-region build-out advancing phase by phase, each proving financing and demand.</p>
+                </div>
+              </div>
+            </div>
+
+          <div class="division-card-footer">
+            <span class="buyers-label">Key Stakeholders: CTOs · Research Leads · Compute Buyers · Investors</span>
+            <a href="#cadrage" class="btn btn-phosphor" onclick="setScoperDivision('compute')">
+              Engage Chimanimani Technologies →
             </a>
           </div>
         </article>
@@ -4323,6 +4415,7 @@
       <div class="package-tabs">
         <button type="button" class="pkg-tab-btn active tab-pkg-tech" data-pkg="tech">Auban Technologies : Cyber Defence · Cloud · Data &amp; AI · Ops</button>
         <button type="button" class="pkg-tab-btn tab-pkg-adv" data-pkg="advisory">Auban Advisory : M&amp;A · Transactions · Corporate Finance</button>
+        <button type="button" class="pkg-tab-btn tab-pkg-chim" data-pkg="compute">Chimanimani Technologies : Sovereign AI · Quant · Robotics Compute</button>
       </div>
 
       <!-- ADVISORY PACKAGES -->
@@ -4464,6 +4557,76 @@
             </div>
           </div>
           <a href="#cadrage" class="btn btn-outline-brass" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Board Briefing Risques')">Schedule the briefing →</a>
+        </div>
+      </div>
+
+            <div class="packages-grid" id="pkgGridCompute" style="display:none;">
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">6 to 10 weeks</span>
+              <span class="pkg-band pkg-band-chim">COMPUTE CORE</span>
+            </div>
+            <h3>Sovereign Compute Readiness Review</h3>
+            <p>Assessment of compute requirements, workload qualification and the engineering path to sovereign AI, quant and robotics compute.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Workload and capacity qualification</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Racking, power and fibre engineering baseline</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Phased investment-gate roadmap</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Sovereign Compute Readiness Review')">Scope compute readiness →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">8 to 12 weeks</span>
+              <span class="pkg-band pkg-band-chim">AI COMPUTE</span>
+            </div>
+            <h3>AI Training &amp; Inference Platform Design</h3>
+            <p>Architecture of sovereign AI compute: GPU cluster design, governed inference services and model workload isolation.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> GPU cluster and topology design</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Sovereign inference service architecture</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Model governance and workload isolation plan</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('AI Training & Inference Platform Design')">Design AI compute →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">4 to 6 weeks</span>
+              <span class="pkg-band pkg-band-chim">QUANT</span>
+            </div>
+            <h3>Quantitative Research Environment</h3>
+            <p>Deterministic, low-latency research compute for modelling, backtesting and simulation at scale.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Deterministic research environment design</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Backtesting and simulation architecture</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Latency and reproducibility engineering</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Quantitative Research Environment')">Scope quant compute →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">10 to 16 weeks</span>
+              <span class="pkg-band pkg-band-chim">CAMPUS</span>
+            </div>
+            <h3>Compute Campus Engineering Blueprint</h3>
+            <p>Full engineering blueprint for a sovereign compute campus: racks, power, cooling, fibre mesh and phased build-out.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Rack, power and cooling engineering</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Inter-campus fibre topology design</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Investment-gated build-out plan</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Compute Campus Engineering Blueprint')">Blueprint the campus →</a>
         </div>
       </div>
     </div>
@@ -4710,6 +4873,10 @@
             <button type="button" class="scoper-btn" data-step="division" data-val="advisory">
               <strong>Auban Advisory</strong>
               <span>M&amp;A · TRANSACTIONS · CORPORATE FINANCE</span>
+            </button>
+                        <button type="button" class="scoper-btn" data-step="division" data-val="compute">
+              <strong>Chimanimani Technologies</strong>
+              <span>SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</span>
             </button>
             <button type="button" class="scoper-btn" data-step="division" data-val="integrated">
               <strong>Integrated Program (Advisory + Technology)</strong>
@@ -5094,6 +5261,9 @@
                   <option value="tech_cyber" selected>[Auban Technologies] Zero Trust Cyber Defence &amp; Resilience</option>
                   <option value="tech_cloud">[Auban Technologies] Sovereign Cloud &amp; Digital Core</option>
                   <option value="tech_ops">[Auban Technologies] 24/7 Operational Maintenance</option>
+                                    <option value="compute_ai">[Chimanimani Technologies] Sovereign AI Compute (Training &amp; Inference)</option>
+                  <option value="compute_quant">[Chimanimani Technologies] Quantitative Research Environment</option>
+                  <option value="compute_campus">[Chimanimani Technologies] Sovereign Compute Campus Blueprint</option>
                   <option value="integrated">[Integrated Programme] Corporate Advisory + Technology Squad</option>
                   <option value="partnership">[Partnership] Strategic Alliance &amp; Ecosystem</option>
                   <option value="careers">[Careers] Application &amp; STEM Talent</option>
@@ -5151,6 +5321,10 @@
             <div class="channel-item">
               <span class="channel-label">AUBAN TECHNOLOGIES :</span>
               <a href="mailto:technology@auban.fr" class="channel-val text-phosphor">technology@auban.fr</a>
+            </div>
+                        <div class="channel-item">
+              <span class="channel-label">CHIMANIMANI TECHNOLOGIES :</span>
+              <a href="mailto:compute@auban.fr" class="channel-val text-phosphor">compute@auban.fr</a>
             </div>
             <div class="channel-item">
               <span class="channel-label">PARTNERSHIPS:</span>
@@ -5408,12 +5582,17 @@
 
         const gridAdv = document.getElementById('pkgGridAdvisory');
         const gridTech = document.getElementById('pkgGridTech');
+        const gridCompute = document.getElementById('pkgGridCompute');
+
+        gridAdv.style.display = 'none';
+        gridTech.style.display = 'none';
+        if (gridCompute) gridCompute.style.display = 'none';
 
         if (pkgType === 'advisory') {
           gridAdv.style.display = 'grid';
-          gridTech.style.display = 'none';
+        } else if (pkgType === 'compute' && gridCompute) {
+          gridCompute.style.display = 'grid';
         } else {
-          gridAdv.style.display = 'none';
           gridTech.style.display = 'grid';
         }
       });
@@ -5523,7 +5702,8 @@
     };
     const divisionMap = {
       advisory: "Auban Advisory : M&A · Transactions · Corporate Finance",
-      technology: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
+      technology: "Auban Technologies : Cyber Defence · Cloud · Data & AI · Ops",
+      compute: "Chimanimani Technologies : Sovereign AI · Quant · Robotics Compute",
       integrated: "Integrated Engagement (Auban Advisory + Auban Technologies)"
     };
     const sizeMap = {
@@ -5624,9 +5804,44 @@
 
       if (!modal) return;
 
-      const isAdvisory = (division === 'advisory');
+      const isCompute = (division === 'compute');
 
-      if (isAdvisory) {
+      if (isCompute) {
+        box.classList.add('mode-tech');
+        badge.className = 'division-badge badge-chim';
+        badge.textContent = 'CHIMANIMANI TECHNOLOGIES';
+        title.textContent = 'Chimanimani Technologies // Sovereign Compute Briefing';
+        sub.textContent = 'Sovereign AI, Quant and Robotics Compute — high-density racks, inter-campus fibre, industrial power.';
+
+        const toEmail = 'compute@auban.fr';
+        const subjText = customSubject || '[Chimanimani Technologies] Sovereign Compute Engagement';
+        const bodyText = [
+          "To the Chimanimani Technologies Engineering Command,",
+          "",
+          "- Organisation : [Name of your organisation or institution]",
+          "- Compute scope : [AI training / AI inference / Quant research / Robotics / Campus engineering]",
+          "- Capacity and workload profile : [GPU-hours, latency, residency requirements]",
+          "- Investment horizon : [Immediate / Current quarter / Early consultation]",
+          "- Preferred exchange hub : [London / Paris / Luxembourg / Amsterdam / Brussels / Lille]",
+          "",
+          "Compute context or constraint :",
+          "[Describe workloads, research objectives, capacity targets and sovereignty requirements]",
+          "",
+          "Direct contact : [Name, Role, Direct Phone Line]"
+        ].join('\n');
+
+        recipient.textContent = toEmail;
+        subject.textContent = subjText;
+        bodyArea.value = bodyText;
+        currentModalTemplateText = bodyText;
+
+        const mailtoUrl = `mailto:${toEmail}?cc=info@auban.fr&subject=${encodeURIComponent(subjText)}&body=${encodeURIComponent(bodyText)}`;
+        const webOutlookUrl = `https://outlook.office.com/mail/deeplink/compose?to=${toEmail}&cc=info@auban.fr&subject=${encodeURIComponent(subjText)}&body=${encodeURIComponent(bodyText)}`;
+
+        desktopBtn.setAttribute('href', mailtoUrl);
+        desktopBtn.className = 'btn btn-phosphor modal-action-btn';
+        webBtn.setAttribute('href', webOutlookUrl);
+      } else if (division === 'advisory') {
         box.classList.remove('mode-tech');
         badge.className = 'division-badge badge-brass';
         badge.textContent = 'AUBAN ADVISORY';

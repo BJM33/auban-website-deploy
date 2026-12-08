@@ -3352,6 +3352,13 @@
     .hero-dual-cards.hero-tri-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .hero-subcard-chim { border-left: 3px solid var(--phosphor-bright); }
     @media(max-width:900px) { .hero-dual-cards.hero-tri-cards { grid-template-columns: 1fr; } }
+    .card-chim { border-top: 4px solid var(--phosphor-bright); }
+    .badge-chim { background: #243018; color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
+    .tagline-chim { color: var(--phosphor-bright) !important; }
+    .blueprint-kicker-chim { color: var(--phosphor-bright); }
+    .badge-chim-stream { color: var(--phosphor-bright); border-color: rgba(163,230,53,.5); }
+    .caption-tag-chim { background: #243018; color: var(--phosphor-bright); }
+    .layer-num-chim { color: var(--phosphor-bright); }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -3702,7 +3709,7 @@
         <p>Auban Technologies porte l'architecture, la sécurité et les opérations. Sa division Auban Advisory apporte la diligence technologique et le conseil stratégique aux dirigeants et investisseurs. Les deux équipes partagent une même trajectoire de décision et de mise en œuvre.</p>
       </div>
 
-      <div class="dual-division-grid">
+      <div class="dual-division-grid tri-division-grid">
         <!-- DIVISION 1: AUBAN ADVISORY -->
         <article class="division-card card-tech crosshair-corner">
           <div>
@@ -3897,6 +3904,91 @@
             <span class="buyers-label">Gesprekspartners: Raden van Bestuur · CEO's · PE-Fondsen · CFO's</span>
             <a href="#cadrage" class="btn btn-brass" onclick="setScoperDivision('advisory')">
               Raadpleeg Auban Advisory →
+            </a>
+          </div>
+        </article>
+        <!-- DIVISION 3: CHIMANIMANI TECHNOLOGIES -->
+        <article class="division-card card-chim crosshair-corner">
+          <div>
+            <span class="division-badge badge-chim">INDUSTRIELE REKENKRACHT // CHIMANIMANI TECHNOLOGIES</span>
+            <h3>Chimanimani Technologies</h3>
+            <div class="division-tagline tagline-chim">CHIMANIMANI TECHNOLOGIES : SOVEREIGN AI · QUANT · ROBOTICA-REKENKRACHT</div>
+            <p class="division-desc">
+              De soevereine rekenkracht van de groep. Chimanimani Technologies ontwerpt industriële rekenkracht voor AI-training en -inferentie, kwantitatief onderzoek en robotica — GPU-racks met hoge dichtheid, dedicated inter-campus glasvezel en industriële vermogensengineering, gestructureerd als onafhankelijke investeringspoorten.
+            </p>
+
+            <div class="service-pillars-list">
+              <div class="pillar-item">
+                <span class="pillar-bullet">01</span>
+                <div>
+                  <strong>Soevereine AI-rekenkracht</strong>
+                  <p>GPU-clusters met hoge dichtheid voor AI-training en -inferentie, met soevereine dataresidentie en bestuurde modelworkloads.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">02</span>
+                <div>
+                  <strong>Rekenkracht voor kwantitatief onderzoek</strong>
+                  <p>Deterministische onderzoeksomgevingen met lage latentie voor kwantitatieve modellering, backtesting en simulatie op schaal.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">03</span>
+                <div>
+                  <strong>Robotica &amp; Edge-computing</strong>
+                  <p>Edge- en industriele rekenkracht voor roboticaworkloads, realtime besturingslussen en integratie van AI met de fysieke wereld.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-bullet">04</span>
+                <div>
+                  <strong>Industriële Vermogens- &amp; Koelingsengineering</strong>
+                  <p>Vermogensontwerp op rackschaal, industriële koelingsengineering en inter-campus glasvezeltopologie voor continue belasting.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="technical-blueprint-card crosshair-corner">
+              <div class="blueprint-header">
+                <span class="blueprint-kicker blueprint-kicker-chim">BLUEPRINT // SOEVEREIN REKENCAMPUS</span>
+                <span class="blueprint-badge badge-chim-stream">REKENENGINEERING VAN INDUSTRIELE KLASSE</span>
+              </div>
+              <div class="blueprint-media-banner">
+                <img src="assets/sovereign-datacenter-vault.webp" alt="Soeverein rekencampus met racks van hoge dichtheid en industriële vermogensengineering voor Chimanimani Technologies" width="1672" height="941" loading="lazy" class="blueprint-picture">
+                <div class="blueprint-picture-caption">
+                  <span class="caption-tag caption-tag-chim">SOEVEREIN REKENCAMPUS</span>
+                  <span>Racks met hoge dichtheid, inter-campus glasvezel en industriële vermogensengineering</span>
+                </div>
+              </div>
+              <div class="defense-layers-grid">
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 01 // RACK</div>
+                  <strong>GPU-racks met hoge dichtheid</strong>
+                  <p>Engineering op rackschaal voor AI-training, inferentie en onderzoeksworkloads.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 02 // FIBRE</div>
+                  <strong>Inter-campus glasvezelnetwerk</strong>
+                  <p>Dedicated glasvezeltopologie die multi-site rekencampussen verbindt.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 03 // POWER</div>
+                  <strong>Industriële vermogensengineering</strong>
+                  <p>Vermogenscapaciteit, redundantie en koelingsontwerp van industriële klasse.</p>
+                </div>
+                <div class="defense-layer-item">
+                  <div class="layer-num layer-num-chim">LAYER 04 // SCALE</div>
+                  <strong>Onafhankelijke investeringspoorten</strong>
+                  <p>Multi-regio uitrol fase voor fase, waarbij elke fase financiering en vraag bewijst.</p>
+                </div>
+              </div>
+            </div>
+
+          <div class="division-card-footer">
+            <span class="buyers-label">Belanghebbenden: CTO's · Onderzoeksleiders · Rekenkracht-kopers · Investeerders</span>
+            <a href="#cadrage" class="btn btn-phosphor" onclick="setScoperDivision('compute')">
+              Betrok Chimanimani Technologies →
             </a>
           </div>
         </article>
@@ -4323,6 +4415,7 @@
       <div class="package-tabs">
         <button type="button" class="pkg-tab-btn active tab-pkg-tech" data-pkg="tech">Auban Technologies : Cyber Defence · Cloud · Data &amp; IA · Ops</button>
         <button type="button" class="pkg-tab-btn tab-pkg-adv" data-pkg="advisory">Auban Advisory : M&amp;A · Transacties · Corporate Finance</button>
+        <button type="button" class="pkg-tab-btn tab-pkg-chim" data-pkg="compute">Chimanimani Technologies : Sovereign AI · Quant · Robotica-rekenkracht</button>
       </div>
 
       <!-- ADVISORY PACKAGES -->
@@ -4464,6 +4557,76 @@
             </div>
           </div>
           <a href="#cadrage" class="btn btn-outline-brass" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Board Briefing Risques')">Briefing inplannen →</a>
+        </div>
+      </div>
+
+            <div class="packages-grid" id="pkgGridCompute" style="display:none;">
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">6 to 10 weeks</span>
+              <span class="pkg-band pkg-band-chim">COMPUTE CORE</span>
+            </div>
+            <h3>Soevereine Rekenkracht-readinessreview</h3>
+            <p>Beoordeling van rekenvereisten, workloadkwalificatie en het engineeringtraject naar soevereine AI-, quant- en robotica-rekenkracht.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Workload- en capaciteitskwalificatie</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Rack-, vermogens- en glasvezelengineering-baseline</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Roadmap met gefaseerde investeringspoorten</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Soevereine Rekenkracht-readinessreview')">Rekenkracht-readiness cadreren →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">8 to 12 weeks</span>
+              <span class="pkg-band pkg-band-chim">AI COMPUTE</span>
+            </div>
+            <h3>AI-trainings- &amp; inferentieplatformontwerp</h3>
+            <p>Architectuur van soevereine AI-rekenkracht: GPU-clusterontwerp, bestuurde inferentiediensten en isolatie van modelworkloads.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> GPU-cluster- en topologieontwerp</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Architectuur van soevereine inferentiediensten</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Modelgovernance- en workloadisolatieplan</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('AI Training & Inference Platform Design')">AI-rekenkracht ontwerpen →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">4 to 6 weeks</span>
+              <span class="pkg-band pkg-band-chim">QUANT</span>
+            </div>
+            <h3>Kwantitatieve onderzoeksomgeving</h3>
+            <p>Deterministische onderzoeksrekenkracht met lage latentie voor modellering, backtesting en simulatie op schaal.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Ontwerp van deterministische onderzoeksomgeving</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Backtesting- en simulatiearchitectuur</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Latentie- en reproduceerbaarheidsengineering</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Kwantitatieve onderzoeksomgeving')">Quant-rekenkracht cadreren →</a>
+        </div>
+
+        <div class="package-card">
+          <div>
+            <div class="pkg-top">
+              <span class="pkg-dur">10 to 16 weeks</span>
+              <span class="pkg-band pkg-band-chim">CAMPUS</span>
+            </div>
+            <h3>Engineeringblueprint rekencampus</h3>
+            <p>Volledige engineeringblueprint voor een soeverein rekencampus: racks, vermogen, koeling, glasvezelnetwerk en gefaseerde uitrol.</p>
+            <div class="pkg-deliverables">
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Rack-, vermogens- en koelingsengineering</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Inter-campus glasvezeltopologieontwerp</div>
+              <div class="pkg-deliv-item"><span class="pkg-dot"></span> Uitrolplan met investeringspoorten</div>
+            </div>
+          </div>
+          <a href="#cadrage" class="btn btn-outline-phosphor" style="font-size:12px; padding:10px 16px;" onclick="selectPackageScope('Engineeringblueprint rekencampus')">Blueprint de campus →</a>
         </div>
       </div>
     </div>
@@ -4710,6 +4873,10 @@
             <button type="button" class="scoper-btn" data-step="division" data-val="advisory">
               <strong>Auban Advisory</strong>
               <span>M&amp;A · TRANSACTIONS · CORPORATE FINANCE</span>
+            </button>
+                        <button type="button" class="scoper-btn" data-step="division" data-val="compute">
+              <strong>Chimanimani Technologies</strong>
+              <span>SOEVEREIN AI · QUANT · ROBOTICA-REKENKRACHT</span>
             </button>
             <button type="button" class="scoper-btn" data-step="division" data-val="integrated">
               <strong>Geïntegreerd Programma (Advisory + Technology)</strong>
@@ -5095,6 +5262,9 @@
                   <option value="tech_cyber" selected>[Auban Technologies] Cyber Defence Zero Trust &amp; Résilience</option>
                   <option value="tech_cloud">[Auban Technologies] Sovereign Cloud &amp; Digital Core</option>
                   <option value="tech_ops">[Auban Technologies] Maintien en Condition Opérationnelle 24/7</option>
+                                    <option value="compute_ai">[Chimanimani Technologies] Soevereine AI-rekenkracht (Training &amp; Inferentie)</option>
+                  <option value="compute_quant">[Chimanimani Technologies] Kwantitatieve Onderzoeksomgeving</option>
+                  <option value="compute_campus">[Chimanimani Technologies] Soeverein Rekencampus-blueprint</option>
                   <option value="integrated">[Programme Intégré] Advisory Corporate + Technology Squad</option>
                   <option value="partnership">[Partenariat] Alliance Stratégique &amp; Écosystème</option>
                   <option value="careers">[Carrières] Candidature &amp; Talents STEM</option>
@@ -5152,6 +5322,10 @@
             <div class="channel-item">
               <span class="channel-label">AUBAN TECHNOLOGIES :</span>
               <a href="mailto:technology@auban.fr" class="channel-val text-phosphor">technology@auban.fr</a>
+            </div>
+                        <div class="channel-item">
+              <span class="channel-label">CHIMANIMANI TECHNOLOGIES :</span>
+              <a href="mailto:compute@auban.fr" class="channel-val text-phosphor">compute@auban.fr</a>
             </div>
             <div class="channel-item">
               <span class="channel-label">PARTNERSCHAPPEN:</span>
@@ -5409,12 +5583,17 @@
 
         const gridAdv = document.getElementById('pkgGridAdvisory');
         const gridTech = document.getElementById('pkgGridTech');
+        const gridCompute = document.getElementById('pkgGridCompute');
+
+        gridAdv.style.display = 'none';
+        gridTech.style.display = 'none';
+        if (gridCompute) gridCompute.style.display = 'none';
 
         if (pkgType === 'advisory') {
           gridAdv.style.display = 'grid';
-          gridTech.style.display = 'none';
+        } else if (pkgType === 'compute' && gridCompute) {
+          gridCompute.style.display = 'grid';
         } else {
-          gridAdv.style.display = 'none';
           gridTech.style.display = 'grid';
         }
       });
@@ -5523,9 +5702,10 @@
       ai: "Enterprise Data, AI & Automatisering"
     };
     const divisionMap = {
-      advisory: "Auban Advisory : M&A · Transactions · Corporate Finance",
+      advisory: "Auban Advisory : M&A · Transacties · Corporate Finance",
       technology: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
-      integrated: "Geïntegreerd Programma (Auban Advisory + Auban Technologies)"
+      compute: "Chimanimani Technologies : Sovereign AI · Quant · Robotica-rekenkracht",
+      integrated: "Integrated Engagement (Auban Advisory + Auban Technologies)"
     };
     const sizeMap = {
       mid: "Middelgrote Onderneming (€50M - €1Mrd)",
@@ -5625,9 +5805,44 @@
 
       if (!modal) return;
 
-      const isAdvisory = (division === 'advisory');
+      const isCompute = (division === 'compute');
 
-      if (isAdvisory) {
+      if (isCompute) {
+        box.classList.add('mode-tech');
+        badge.className = 'division-badge badge-chim';
+        badge.textContent = 'CHIMANIMANI TECHNOLOGIES';
+        title.textContent = 'Chimanimani Technologies // Sovereign Compute Briefing';
+        sub.textContent = 'Sovereign AI, Quant and Robotics Compute — high-density racks, inter-campus fibre, industrial power.';
+
+        const toEmail = 'compute@auban.fr';
+        const subjText = customSubject || '[Chimanimani Technologies] Sovereign Compute Engagement';
+        const bodyText = [
+          "To the Chimanimani Technologies Engineering Command,",
+          "",
+          "- Organisation : [Name of your organisation or institution]",
+          "- Compute scope : [AI training / AI inference / Quant research / Robotics / Campus engineering]",
+          "- Capacity and workload profile : [GPU-hours, latency, residency requirements]",
+          "- Investment horizon : [Immediate / Current quarter / Early consultation]",
+          "- Preferred exchange hub : [London / Paris / Luxembourg / Amsterdam / Brussels / Lille]",
+          "",
+          "Compute context or constraint :",
+          "[Describe workloads, research objectives, capacity targets and sovereignty requirements]",
+          "",
+          "Direct contact : [Name, Role, Direct Phone Line]"
+        ].join('\n');
+
+        recipient.textContent = toEmail;
+        subject.textContent = subjText;
+        bodyArea.value = bodyText;
+        currentModalTemplateText = bodyText;
+
+        const mailtoUrl = `mailto:${toEmail}?cc=info@auban.fr&subject=${encodeURIComponent(subjText)}&body=${encodeURIComponent(bodyText)}`;
+        const webOutlookUrl = `https://outlook.office.com/mail/deeplink/compose?to=${toEmail}&cc=info@auban.fr&subject=${encodeURIComponent(subjText)}&body=${encodeURIComponent(bodyText)}`;
+
+        desktopBtn.setAttribute('href', mailtoUrl);
+        desktopBtn.className = 'btn btn-phosphor modal-action-btn';
+        webBtn.setAttribute('href', webOutlookUrl);
+      } else if (division === 'advisory') {
         box.classList.remove('mode-tech');
         badge.className = 'division-badge badge-brass';
         badge.textContent = 'AUBAN ADVISORY';
