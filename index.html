@@ -6745,6 +6745,7 @@
       .package-tabs { flex-wrap: wrap; }
       .pkg-tab-btn { white-space: normal; max-width: 100%; }
     }
+    #div-technologies, #div-advisory, #div-compute { scroll-margin-top: 110px; }
 </style>
   <link rel="stylesheet" href="olive-theme.css">
 </head>
@@ -6804,9 +6805,9 @@
       </div>
 
       <nav class="header-nav" aria-label="Navigation principale">
-        <a href="#divisions" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technologies</a>
-        <a href="#divisions" class="nav-link nav-advisory" onclick="setScoperDivision('advisory')">Auban Advisory</a>
-        <a href="#divisions" class="nav-link nav-tech" onclick="setScoperDivision('compute')">Chimanimani Technologies</a>
+        <a href="#div-technologies" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technologies</a>
+        <a href="#div-advisory" class="nav-link nav-advisory" onclick="setScoperDivision('advisory')">Auban Advisory</a>
+        <a href="#div-compute" class="nav-link nav-tech" onclick="setScoperDivision('compute')">Chimanimani Technologies</a>
         <a href="#bridge" class="nav-link">Pont Opérationnel</a>
         <a href="#careers" class="nav-link">Carrières</a>
         <a href="#partnerships" class="nav-link">Partenariats</a>
@@ -7116,7 +7117,7 @@
 
       <div class="dual-division-grid tri-division-grid">
         <!-- DIVISION 1: AUBAN ADVISORY -->
-        <article class="division-card card-tech crosshair-corner">
+        <article id="div-technologies" class="division-card card-tech crosshair-corner">
           <div>
             <span class="division-badge badge-phosphor">PLATEFORME PRINCIPALE // AUBAN TECHNOLOGIES</span>
             <h3>Auban Technologies</h3>
@@ -7210,7 +7211,7 @@
         </article>
 
         <!-- DIVISION 2: AUBAN TECHNOLOGIES -->
-        <article class="division-card card-advisory crosshair-corner">
+        <article id="div-advisory" class="division-card card-advisory crosshair-corner">
           <div>
             <span class="division-badge badge-brass">DIVISION CONSEIL // AUBAN ADVISORY</span>
             <h3>Auban Advisory</h3>
@@ -7313,7 +7314,7 @@
           </div>
         </article>
         <!-- DIVISION 3: CHIMANIMANI TECHNOLOGIES -->
-        <article class="division-card card-chim crosshair-corner">
+        <article id="div-compute" class="division-card card-chim crosshair-corner">
           <div>
             <span class="division-badge badge-chim">FORCE DE CALCUL INDUSTRIEL // CHIMANIMANI TECHNOLOGIES</span>
             <h3>Chimanimani Technologies</h3>
