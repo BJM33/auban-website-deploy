@@ -54,9 +54,17 @@ Everything else is a **301 redirect** to one of those two:
 |---|---|
 | `https://www.auban.fr/…` | `https://auban.fr/…` |
 | `https://auban.eu/…` | `https://www.auban.eu/…` |
-| `https://auban.fr/en`, `/en.html` | `https://www.auban.eu/` |
-| `https://www.auban.eu/en`, `/en.html` | `https://www.auban.eu/` |
-| `https://www.auban.eu/fr` | `https://auban.fr/` |
+| `https://auban.fr/en`, `/en/`, `/en.html` | `https://www.auban.eu/` |
+| `https://www.auban.eu/en`, `/en/` | `https://www.auban.eu/` |
+| `https://www.auban.eu/fr`, `https://auban.eu/fr` | `https://auban.fr/` |
+
+`https://www.auban.eu/en.html` is the English file itself and is served with a
+200; its `<link rel="canonical">` points at `https://www.auban.eu/`, which is
+how Google consolidates it. It cannot be redirected, because the root dispatch
+rewrites internally to `en.html` — Apache re-runs the ruleset on the rewritten
+path, so a rule matching `en.html` would send the request back to the root and
+loop. **The same applies to `index.html` on the .fr host: never add a rule that
+matches the file the root dispatch rewrites to.**
 
 The rules live in `.htaccess`. **The same `.htaccess` file is deployed to both
 hosts**, so it must stay host-aware. `www.auban.fr` and `www.auban.eu` already

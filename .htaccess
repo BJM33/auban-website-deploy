@@ -19,21 +19,22 @@
   # final canonical URL in a single hop instead of a chain of two.
 
   # The English edition has exactly one address: https://www.auban.eu/
-  # Every English URL - on auban.fr and on the .eu host alike - is redirected
-  # there, including the old /en and /en.html bookmarks.
+  # Every English URL on auban.fr is redirected there.
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
   RewriteRule ^en(\.html|/)?$ https://www.auban.eu/ [L,R=301]
+
+  # On the .eu host only /en and /en/ are redirected. The file itself is
+  # NOT redirected, because the root dispatch below rewrites internally to
+  # en.html: Apache re-runs the ruleset on the rewritten path, and a rule
+  # matching en.html would send it straight back to the root - a loop.
+  # The canonical link on the page consolidates /en.html instead.
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
-  RewriteRule ^en(\.html|/)?$ https://www.auban.eu/ [L,R=301]
+  RewriteRule ^en/?$ https://www.auban.eu/ [L,R=301]
 
   # The French edition has exactly one address: https://auban.fr/
   # /fr on the .eu host points back to the French home.
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
   RewriteRule ^fr/?$ https://auban.fr/ [L,R=301]
-
-  # The page files themselves are not indexable addresses either.
-  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
-  RewriteRule ^index\.html$ https://auban.fr/ [L,R=301]
 
   # Canonical hosts. www.auban.fr folds into auban.fr; auban.eu folds into
   # www.auban.eu. Both hostnames are already served from the same webroot.
