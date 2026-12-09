@@ -5,14 +5,6 @@
    stylesheet no longer blocks the first paint. font-display: swap on every
    face. Files: SIL Open Font License 1.1 - see assets/fonts/*-OFL.txt.
    ========================================================================== */
-/* ==========================================================================
-   SELF-HOSTED WEBFONTS
-   DM Sans, JetBrains Mono and Manrope are served from this domain.
-   No request is made to Google, so no visitor IP reaches a third
-   party and the stylesheet no longer blocks the first paint.
-   Files: SIL Open Font License 1.1 (see OFL.txt in this folder).
-   ========================================================================== */
-
 @font-face {
   font-family: 'DM Sans';
   font-style: normal;

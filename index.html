@@ -7,7 +7,7 @@
   <meta name="description" content="Auban réunit trois forces de rang égal : Auban Technologies (cyberdéfense, cloud, data &amp; IA, opérations), Auban Advisory (M&amp;A, transactions, finance d'entreprise, diligence) et Chimanimani Technologies (calcul souverain : IA, quant, robotique). Lille, Paris, Londres, Luxembourg, Amsterdam, Bruxelles.">
   <link rel="canonical" href="https://auban.fr/">
   <link rel="alternate" hreflang="fr" href="https://auban.fr/">
-  <link rel="alternate" hreflang="en" href="https://www.auban.eu/">
+  <link rel="alternate" hreflang="en" href="https://auban.fr/en">
   <link rel="alternate" hreflang="x-default" href="https://auban.fr/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -774,6 +774,9 @@
       text-transform: uppercase;
       color: var(--phosphor-bright);
       white-space: nowrap;
+    }
+    @media (max-width: 560px) {
+      .hero-force-names { white-space: normal; line-height: 1.5; }
     }
     .hero-lead {
       font-size: 19.5px;
@@ -3533,8 +3536,8 @@
         </div>
         <div class="header-lang-wrap">
           <div class="lang-switcher" role="group" aria-label="Langue">
-            <a href="https://auban.fr/" class="lang-btn active" aria-current="page" hreflang="fr" lang="fr">FR</a>
-            <a href="https://www.auban.eu/" class="lang-btn" hreflang="en" lang="en">EN</a>
+            <a href="/fr" class="lang-btn active" aria-current="page" hreflang="fr" lang="fr">FR</a>
+            <a href="/en" class="lang-btn" hreflang="en" lang="en">EN</a>
           </div>
         </div>
       </div>
@@ -3549,7 +3552,7 @@
           <a href="#careers">Carrières &amp; Recrutement</a>
           <a href="#partnerships">Partenariats Stratégiques</a>
           <a href="#contact">Contact &amp; Demandes d'Intervention</a>
-          <a href="https://www.auban.eu/" hreflang="en" lang="en">English Edition (EN) ↗</a>
+          <a href="/en" hreflang="en" lang="en">English Edition (EN) ↗</a>
           <div style="padding: 10px 0; display:flex; flex-wrap:wrap; gap:8px;">
             <button type="button" class="header-cta-tech" style="flex:1;" onclick="openOutlookPopout('technology')">Outlook Tech ↗</button>
             <button type="button" class="header-cta-chim" style="flex:1;" onclick="openOutlookPopout('compute')">Outlook Calcul ↗</button>
@@ -3814,7 +3817,7 @@
   <section class="editorial-section" aria-label="DU CONSEIL À L'EXÉCUTION">
     <div class="container">
       <figure class="editorial-frame">
-        <img src="assets/strategy-delivery.webp" srcset="assets/strategy-delivery-640w.webp 640w, assets/strategy-delivery-1080w.webp 1080w, assets/strategy-delivery.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="" width="1672" height="941" decoding="async" loading="eager" fetchpriority="high" decoding="async">
+        <img src="assets/strategy-delivery.webp" srcset="assets/strategy-delivery-640w.webp 640w, assets/strategy-delivery-1080w.webp 1080w, assets/strategy-delivery.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="" width="1672" height="941" loading="eager" fetchpriority="high" decoding="async">
         <div class="editorial-content"><span class="eyebrow">DU CONSEIL À L'EXÉCUTION</span><h2>Des décisions plus solides. Des systèmes qui tiennent.</h2><p>La valeur d'une transaction dépend aussi de la qualité de son architecture, de sa sécurité et de sa capacité à fonctionner après le closing.</p></div>
       </figure>
       <p class="editorial-caption">Visuel éditorial créé pour illustrer la collaboration entre stratégie et ingénierie.</p>
@@ -4419,11 +4422,11 @@
 
       <div class="visual-gallery">
         <figure class="visual-story">
-          <img src="assets/engineering-room.webp" srcset="assets/engineering-room-640w.webp 640w, assets/engineering-room-1080w.webp 1080w, assets/engineering-room.webp 1376w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Baie de serveurs haute densité et console de diagnostic réseau dans un centre de données souverain." width="1672" height="941" decoding="async" loading="lazy" decoding="async">
+          <img src="assets/engineering-room.webp" srcset="assets/engineering-room-640w.webp 640w, assets/engineering-room-1080w.webp 1080w, assets/engineering-room.webp 1376w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Baie de serveurs haute densité et console de diagnostic réseau dans un centre de données souverain." width="1376" height="768" loading="lazy" decoding="async">
           <figcaption><span class="story-kicker">01 / PLATEFORMES</span><strong>Architecture en production</strong><p>Comprendre les dépendances techniques avant de moderniser.</p></figcaption>
         </figure>
         <figure class="visual-story">
-          <img src="assets/critical-infrastructure.webp" srcset="assets/critical-infrastructure-640w.webp 640w, assets/critical-infrastructure-1080w.webp 1080w, assets/critical-infrastructure.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Vue d'un site d'infrastructure énergétique au lever du jour." width="1672" height="941" decoding="async" loading="lazy" decoding="async">
+          <img src="assets/critical-infrastructure.webp" srcset="assets/critical-infrastructure-640w.webp 640w, assets/critical-infrastructure-1080w.webp 1080w, assets/critical-infrastructure.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Vue d'un site d'infrastructure énergétique au lever du jour." width="1672" height="941" loading="lazy" decoding="async">
           <figcaption><span class="story-kicker">02 / RÉSILIENCE</span><strong>Systèmes critiques</strong><p>Relier cybersécurité, continuité et décisions d'investissement.</p></figcaption>
         </figure>
         <p class="visual-gallery-note">Images éditoriales illustratives créées pour le site.</p>
@@ -4800,11 +4803,11 @@
       <div class="field-stories-head"><div><span class="field-kicker">DANS LES SYSTÈMES RÉELS</span><h2>Des décisions qui touchent chaque environnement.</h2></div><p>De la plateforme de données au laboratoire, une architecture fiable rend les choix stratégiques possibles.</p></div>
       <div class="field-story-grid">
         <figure class="field-story">
-          <img src="assets/data-collaboration.webp" srcset="assets/data-collaboration-640w.webp 640w, assets/data-collaboration-1080w.webp 1080w, assets/data-collaboration.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Supervision analytique et consoles de données sécurisées dans un centre décisionnel." width="1672" height="941" decoding="async" loading="lazy" decoding="async">
+          <img src="assets/data-collaboration.webp" srcset="assets/data-collaboration-640w.webp 640w, assets/data-collaboration-1080w.webp 1080w, assets/data-collaboration.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Supervision analytique et consoles de données sécurisées dans un centre décisionnel." width="1672" height="941" loading="lazy" decoding="async">
           <figcaption><span class="field-index">03 / DATA & IA</span><h3>Données gouvernées</h3><p>Des flux, des usages et des contrôles souverains à relier dans une même architecture.</p></figcaption>
         </figure>
         <figure class="field-story">
-          <img src="assets/life-sciences-lab.webp" srcset="assets/life-sciences-lab-640w.webp 640w, assets/life-sciences-lab-1080w.webp 1080w, assets/life-sciences-lab.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Environnement de laboratoire et robotique analytique pour sciences de la vie." width="1672" height="941" decoding="async" loading="lazy" decoding="async">
+          <img src="assets/life-sciences-lab.webp" srcset="assets/life-sciences-lab-640w.webp 640w, assets/life-sciences-lab-1080w.webp 1080w, assets/life-sciences-lab.webp 1672w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Environnement de laboratoire et robotique analytique pour sciences de la vie." width="1672" height="941" loading="lazy" decoding="async">
           <figcaption><span class="field-index">04 / SANTÉ & SCIENCES</span><h3>Environnements sensibles</h3><p>La qualité des flux et des accès compte autant que la performance des systèmes.</p></figcaption>
         </figure>
       </div>
@@ -5541,7 +5544,7 @@
               <span class="topology-status"><span class="pulse-dot"></span> MAILLAGE ACTIF</span>
             </div>
             <div class="topology-visual-wrap">
-              <img src="assets/multihub-network.webp" srcset="assets/multihub-network-640w.webp 640w, assets/multihub-network-1080w.webp 1080w, assets/multihub-network.webp 1376w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Cartographie du réseau souverain multi-hubs Auban (London, Paris, Luxembourg, Amsterdam, Bruxelles, Lille)" width="1672" height="941" class="topology-hero-img" loading="lazy" decoding="async">
+              <img src="assets/multihub-network.webp" srcset="assets/multihub-network-640w.webp 640w, assets/multihub-network-1080w.webp 1080w, assets/multihub-network.webp 1376w" sizes="(max-width: 1340px) calc(100vw - 32px), 1340px" alt="Cartographie du réseau souverain multi-hubs Auban (London, Paris, Luxembourg, Amsterdam, Bruxelles, Lille)" width="1376" height="768" class="topology-hero-img" loading="lazy" decoding="async">
               <div class="topology-visual-hud">
                 <span class="hud-pill"><span class="pulse-dot"></span> FIBRE CHIFFRÉE DÉDIÉE</span>
                 <span class="hud-latency">LATENCE MOYENNE &lt; 3.2ms</span>
@@ -6489,9 +6492,15 @@
   var host = (location.hostname || '').toLowerCase();
   if (host !== 'auban.eu' && host.slice(-8) !== 'auban.eu') return;
   var can = document.querySelector('link[rel="canonical"]');
-  if (can) can.setAttribute('href', 'https://auban.fr/');
+  if (can) can.setAttribute('href', 'https://www.auban.eu/fr');
   var ogu = document.querySelector('meta[property="og:url"]');
-  if (ogu) ogu.setAttribute('content', 'https://auban.fr/');
+  if (ogu) ogu.setAttribute('content', 'https://www.auban.eu/fr');
+  var altFr = document.querySelector('link[rel="alternate"][hreflang="fr"]');
+  if (altFr) altFr.setAttribute('href', 'https://www.auban.eu/fr');
+  var altEn = document.querySelector('link[rel="alternate"][hreflang="en"]');
+  if (altEn) altEn.setAttribute('href', 'https://www.auban.eu/');
+  var altDef = document.querySelector('link[rel="alternate"][hreflang="x-default"]');
+  if (altDef) altDef.setAttribute('href', 'https://www.auban.eu/');
   function fixText(s){ return s.split('@auban.fr').join('@auban.eu'); }
   function fixNode(n){
     if (n.nodeType === 3) {

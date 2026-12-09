@@ -41,62 +41,36 @@ surface, not only the visible copy:
 
 ## 2. DOMAINS & DEPLOYMENT
 
-### Canonical URLs (one per edition)
+### Independent domains & editions (no cross-domain redirects)
 
-| Edition | Canonical URL | Served from |
-|---|---|---|
-| French | `https://auban.fr/` | `index.html` |
-| English | `https://www.auban.eu/` | `en.html` |
+`auban.fr` and `www.auban.eu` operate as **strictly independent** bilingual websites on their own domains:
 
-Everything else is a **301 redirect** to one of those two:
+| Site | Default `/` | `/fr` | `/en` | Contact email domain |
+|---|---|---|---|---|
+| `https://auban.fr/` | French (`index.html`) | French (`index.html`) | English (`en.html`) | `@auban.fr` |
+| `https://www.auban.eu/` | English (`en.html`) | French (`index.html`) | English (`en.html`) | `@auban.eu` |
 
-| From | To |
-|---|---|
-| `https://www.auban.fr/…` | `https://auban.fr/…` |
-| `https://auban.eu/…` | `https://www.auban.eu/…` |
-| `https://auban.fr/en`, `/en/`, `/en.html` | `https://www.auban.eu/` |
-| `https://www.auban.eu/en`, `/en/` | `https://www.auban.eu/` |
-| `https://www.auban.eu/fr`, `https://auban.eu/fr` | `https://auban.fr/` |
-
-`https://www.auban.eu/en.html` and `https://www.auban.eu/en` are the English
-file and are served with a 200; the `<link rel="canonical">` points at
-`https://www.auban.eu/`, which is how Google consolidates them. They cannot be
-redirected, and two Apache behaviours make any attempt dangerous:
-
-- **A redirect whose target is the request's own host and scheme is
-  internalised.** Apache does not send a 301 to the browser; it re-enters the
-  rewrite ruleset on the target path instead. A rule like
-  `RewriteRule ^en/?$ https://www.auban.eu/ [L,R=301]` therefore silently
-  becomes "rewrite /en to / and carry on", which is not what it looks like.
-- **An internal rewrite re-runs the ruleset.** The root dispatch rewrites the
-  root to `en.html` (on .eu) or `index.html` (on .fr); a rule that matches
-  those file names sends the request straight back to the root, and the
-  browser loops.
-
-So: **never redirect a URL to its own host, and never add a rule that matches
-the file the root dispatch rewrites to.** Redirect across hosts freely — that
-is what actually reaches the browser.
-
-The rules live in `.htaccess`. **The same `.htaccess` file is deployed to both
-hosts**, so it must stay host-aware. `www.auban.fr` and `www.auban.eu` already
-resolve to the same webroot (51.91.236.255) — verify with `Resolve-DnsName`
-before changing any host rule.
+Same-site canonical redirects only:
+- `https://www.auban.fr/…` → `https://auban.fr/…`
+- `https://auban.eu/…` → `https://www.auban.eu/…`
+- **Never** redirect `/en` on `auban.fr` to `auban.eu`, and **never** redirect `/fr` on `auban.eu` to `auban.fr`. The FR / EN header switchers stay on the visitor's current domain (`/fr` and `/en`).
 
 ### auban.fr — Git auto-deploy (primary pipeline)
 - Repo: `github.com/BJM33/auban-website-deploy` (branch `main`)
 - OVH hosting has Git deployment configured: **every `git push origin main`
   deploys automatically within ~30 seconds**. A push is a production deploy.
 
-### www.auban.eu — SFTP manual deploy
+### www.auban.eu — Standalone build & SFTP deploy (`C:\dev\web\deploy_auban_eu.py`)
 - OVH hosting: `aubanee.cluster129.hosting.ovh.net` (free 100 MB plan,
   separate OVH account `vd412966-ovh`)
 - **Git deployment is NOT available on this plan** (`allowedVcsWebsites: 0`).
-- Deploy by SFTP: host `ssh.cluster129.hosting.ovh.net`, port 22, user `aubanee`.
-- Python `paramiko` is installed and works for this.
-- Webroot: `www/`
-- **After pushing to `main`, the `.eu` host still needs its own SFTP deploy**,
-  otherwise `www.auban.eu` keeps serving the old English page. This is the one
-  step the git pipeline does not cover.
+- Deploy via `python C:\dev\web\deploy_auban_eu.py --deploy` (reads SFTP
+  credentials from `C:\dev\web\ANTIGRAVITY-CREDENTIALS.md`), which builds a
+  standalone `.eu` bundle (static `www.auban.eu` canonicals/hreflangs/JSON-LD,
+  `.eu` sitemap/robots, `.eu`-specific `.htaccess`, and `@auban.eu` emails)
+  and uploads it to `www/`.
+- **After pushing to `main`, run `deploy_auban_eu.py --deploy`**, otherwise
+  `www.auban.eu` keeps serving the old files.
 
 ---
 
@@ -128,8 +102,7 @@ website-deploy/            (git repo — source of truth for auban.fr)
 - **Top command ribbon:** 3 forces + hubs
 - **Sticky header:** nav (Auban Technologies / Auban Advisory / Chimanimani
   Technologies / Pont Opérationnel / Carrières / Partenariats / Contact) +
-  3 CTA buttons + a language switcher that links straight to the two canonical
-  URLs (`https://auban.fr/` and `https://www.auban.eu/`).
+  3 CTA buttons + an on-domain `FR / EN` language switcher (`/fr` and `/en`).
 - **Hero:** 3 pills, headline, 3 sub-cards (one per force)
 - **Three-forces strip** (`.chimanimani-strip`): 3 equal cards, each with its
   own concept panel (`.force-note`), equal heights, badges IS/ADV/COMPUTE
