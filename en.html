@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr" data-hierarchy="technology-primary">
+<html lang="en" data-hierarchy="technology-primary">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auban Technologies | Cyber, cloud, data &amp; division Auban Advisory</title>
-  <meta name="description" content="Auban Technologies conçoit, sécurise et exploite les systèmes critiques. Auban Advisory, sa division de conseil, éclaire les transactions et décisions stratégiques.">
-  <link rel="canonical" href="https://auban.fr/">
+  <title>Auban Technologies | Cyber, Cloud, Data &amp; Auban Advisory Division</title>
+  <meta name="description" content="Auban Technologies engineers, secures, and operates critical systems. Auban Advisory guides transactions and strategic decisions, while Chimanimani Technologies engineers sovereign AI, quant, and robotics compute.">
+  <link rel="canonical" href="https://auban.fr/en.html">
   <link rel="alternate" hreflang="fr" href="https://auban.fr/">
   <link rel="alternate" hreflang="en" href="https://auban.fr/en.html">
   <link rel="alternate" hreflang="x-default" href="https://auban.fr/en.html">
@@ -19,17 +19,17 @@
   <meta property="og:site_name" content="Auban Technologies">
   <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://auban.fr/en.html">
-  <meta property="og:title" content="Auban Technologies | Ingénierie critique &amp; division Auban Advisory">
-  <meta property="og:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technologies. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
+  <meta property="og:title" content="Auban Technologies | Critical Engineering, Auban Advisory &amp; Chimanimani Compute">
+  <meta property="og:description" content="Cyber defence, cloud, data, AI and operations by Auban Technologies. Auban Advisory leads tech M&amp;A and due diligence; Chimanimani Technologies engineers sovereign compute.">
   <meta property="og:image" content="https://auban.fr/og-technology-v2.png">
-  <meta property="og:image:width" content="1731">
-  <meta property="og:image:height" content="909">
-  <meta property="og:image:alt" content="Auban Technologies and its Auban Advisory division">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Auban Technologies, Auban Advisory and Chimanimani Technologies">
 
   <!-- Twitter / X Card Protocol -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Auban Technologies | Ingénierie critique &amp; division Auban Advisory">
-  <meta name="twitter:description" content="Cyber Defence, cloud, data, IA et opérations par Auban Technologies. Auban Advisory accompagne les décisions, transactions et due diligences technologiques.">
+  <meta name="twitter:title" content="Auban Technologies | Critical Engineering, Auban Advisory &amp; Chimanimani Compute">
+  <meta name="twitter:description" content="Cyber defence, cloud, data, AI and operations by Auban Technologies. Auban Advisory leads tech M&amp;A and due diligence; Chimanimani Technologies engineers sovereign compute.">
   <meta name="twitter:image" content="https://auban.fr/og-technology-v2.png">
 
   <!-- Institutional Schema.org Structured Data -->
@@ -45,7 +45,7 @@
         "url": "https://auban.fr/",
         "logo": "https://auban.fr/apple-touch-icon.png",
         "image": "https://auban.fr/og-technology-v2.png",
-        "description": "Auban Technologies est la plateforme principale d'ingénierie cyber, cloud, data et opérations. Auban Advisory est sa division de conseil stratégique et de diligence technologique.",
+        "description": "Auban Technologies designs, secures and operates critical cyber, cloud, data and operational systems, alongside Auban Advisory for strategic technology transactions and Chimanimani Technologies for sovereign AI, quant and robotics compute.",
         "email": "info@auban.fr",
         "telephone": "+33758585705",
         "address": [
@@ -87,24 +87,30 @@
           "BE",
           "EU"
         ],
-        "department": {
-          "@type": "Organization",
-          "name": "Auban Advisory",
-          "description": "Strategic and technology transaction advisory division of Auban Technologies."
-        }
+        "department": [
+          {
+            "@type": "Organization",
+            "name": "Auban Advisory",
+            "description": "Strategic and technology transaction advisory division of Auban Technologies."
+          },
+          {
+            "@type": "Organization",
+            "name": "Chimanimani Technologies",
+            "description": "Sovereign AI, quantitative research and robotics compute engineering force."
+          }
+        ]
       },
       {
         "@type": "WebSite",
         "@id": "https://auban.fr/#website",
-        "url": "https://auban.fr/",
+        "url": "https://auban.fr/en.html",
         "name": "Auban Technologies",
         "publisher": {
           "@id": "https://auban.fr/#organization"
         },
         "inLanguage": [
           "fr-FR",
-          "en-GB",
-          "nl-NL"
+          "en-GB"
         ]
       }
     ]
@@ -317,6 +323,32 @@
       color: #04080a;
       transform: translateY(-2px);
       box-shadow: 0 8px 30px rgba(56, 189, 248, 0.65);
+    }
+    .btn-chim {
+      background: #243018;
+      color: var(--phosphor-bright);
+      border: 1px solid rgba(163, 230, 53, 0.55);
+      box-shadow: 0 4px 20px rgba(163, 230, 53, 0.16);
+    }
+    .btn-chim:hover {
+      background: var(--phosphor-bright);
+      color: #142009;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(163, 230, 53, 0.38);
+    }
+    .scoper-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-copy-brief {
+      background: transparent;
+      color: var(--olive-ink, #25351f);
+      border: 1px solid rgba(56, 75, 42, 0.45);
+    }
+    .btn-copy-brief:hover {
+      background: rgba(56, 75, 42, 0.1);
     }
     .btn-glass {
       background: rgba(255, 255, 255, 0.06);
@@ -1714,29 +1746,8 @@
     }
 
     /* Responsive adjustments */
-    @media (max-width: 1100px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .dual-division-grid { grid-template-columns: 1fr; }
-      .stem-grid { grid-template-columns: repeat(2, 1fr); }
-      .packages-grid { grid-template-columns: repeat(2, 1fr); }
-      .bridge-cards-grid { grid-template-columns: 1fr; }
-      .console-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-      .scoper-options-grid { grid-template-columns: 1fr; }
-      .product-portfolio-grid { grid-template-columns: 1fr; }
-      .brand-location-tag { display: none; }
-    }
-    @media (max-width: 768px) {
+    @media (max-width: 1280px) {
       .header-nav, .header-dual-cta { display: none; }
-      .container { width: min(100% - 32px, 1340px); }
-      .stem-grid { grid-template-columns: 1fr; }
-      .packages-grid { grid-template-columns: 1fr; }
-      .faq-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
-      .hero-dual-cards { grid-template-columns: 1fr; }
-      .visual-mode-tabs { grid-template-columns: repeat(2, 1fr); }
-      .diag-badge { display: none; }
-      .section-head { flex-direction: column; align-items: flex-start; gap: 16px; }
       .mobile-nav { display: block; position: relative; }
       .mobile-nav summary {
         list-style: none;
@@ -1754,6 +1765,7 @@
         top: calc(100% + 10px);
         right: 0;
         min-width: 240px;
+        max-width: calc(100vw - 32px);
         padding: 14px;
         display: grid;
         gap: 6px;
@@ -1764,6 +1776,40 @@
       }
       .mobile-nav-panel a { color: #cbd5ce; padding: 8px 10px; border-radius: 4px; font-weight: 700; font-size: 13.5px; }
       .mobile-nav-panel a:hover { background: rgba(56, 189, 248, 0.12); color: var(--phosphor-bright); }
+    }
+    @media (max-width: 1100px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .dual-division-grid { grid-template-columns: 1fr; }
+      .stem-grid { grid-template-columns: repeat(2, 1fr); }
+      .packages-grid { grid-template-columns: repeat(2, 1fr); }
+      .bridge-cards-grid { grid-template-columns: 1fr; }
+      .console-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .scoper-options-grid { grid-template-columns: 1fr; }
+      .product-portfolio-grid { grid-template-columns: 1fr; }
+      .brand-location-tag { display: none; }
+    }
+    @media (max-width: 768px) {
+      .container { width: min(100% - 32px, 1340px); }
+      .stem-grid { grid-template-columns: 1fr; }
+      .packages-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-dual-cards { grid-template-columns: 1fr; }
+      .visual-mode-tabs { grid-template-columns: repeat(2, 1fr); }
+      .diag-badge { display: none; }
+      .section-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+    }
+    @media (max-width: 520px) {
+      .header-inner { height: 70px; gap: 8px; }
+      .brand-logo { gap: 8px; }
+      .au-monogram-svg { width: 32px; height: 32px; }
+      .brand-text-title { font-size: 13.5px; letter-spacing: 0.04em; }
+      .brand-text-sub { font-size: 7.5px; letter-spacing: 0.08em; }
+      .header-actions { gap: 6px; margin-left: auto; }
+      .lang-switcher { padding: 2px 3px; font-size: 10px; }
+      .lang-btn { padding: 2px 6px; }
+      .mobile-nav summary { padding: 6px 9px; font-size: 12px; }
     }
   
     /* ========================================================
@@ -3400,7 +3446,7 @@
     <div class="container command-ribbon-inner">
       <div class="ribbon-unit">
         <span class="ribbon-kicker kicker-tech">AUBAN TECHNOLOGIES</span>
-        <span class="ribbon-desc">CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
+        <span class="ribbon-desc">CYBER DEFENCE · CLOUD · DATA &amp; AI · OPS</span>
       </div>
       <div class="ribbon-sep">┃</div>
       <div class="ribbon-unit">
@@ -3408,7 +3454,6 @@
         <span class="ribbon-desc">TECH CORPORATE CONSULTANCY · M&amp;A · STRATEGY</span>
       </div>
       <div class="ribbon-sep">┃</div>
-            <div class="ribbon-sep">┃</div>
       <div class="ribbon-unit">
         <span class="ribbon-kicker kicker-chim">CHIMANIMANI TECHNOLOGIES</span>
         <span class="ribbon-desc">SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</span>
@@ -3446,7 +3491,7 @@
       </div>
 
       <nav class="header-nav" aria-label="Main navigation">
-        <a href="#div-technologies" class="nav-link nav-tech" onclick="setScoperDivision('tech')">Auban Technologies</a>
+        <a href="#div-technologies" class="nav-link nav-tech" onclick="setScoperDivision('technology')">Auban Technologies</a>
         <a href="#div-advisory" class="nav-link nav-advisory" onclick="setScoperDivision('advisory')">Auban Advisory</a>
         <a href="#div-compute" class="nav-link nav-tech" onclick="setScoperDivision('compute')">Chimanimani Technologies</a>
         <a href="#bridge" class="nav-link">Operational Bridge</a>
@@ -3461,22 +3506,28 @@
           <button type="button" class="header-cta-chim" onclick="openOutlookPopout('compute')" title="Open Chimanimani Compute Briefing">Compute Engagement ↗</button>
           <button type="button" class="header-cta-advisory" onclick="openOutlookPopout('advisory')" title="Open Outlook Advisory Briefing">Advisory Mandate ↗</button>
         </div>
+        <div class="header-lang-wrap">
+          <div class="lang-switcher" role="group" aria-label="Language">
+            <a href="/fr" class="lang-btn" hreflang="fr" lang="fr">FR</a>
+            <a href="/en" class="lang-btn active" aria-current="page" hreflang="en" lang="en">EN</a>
+          </div>
         </div>
+      </div>
 
       <details class="mobile-nav">
         <summary>Menu</summary>
         <nav class="mobile-nav-panel" aria-label="Mobile navigation">
-
-          <a href="#divisions" onclick="setScoperDivision('tech')">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</a>
-          <a href="#divisions" onclick="setScoperDivision('advisory')">AUBAN ADVISORY : CONSEIL CORPORATE &amp; TECH M&amp;A</a>
-                    <a href="#divisions" onclick="setScoperDivision('compute')">CHIMANIMANI TECHNOLOGIES : SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</a>
-          <a href="#divisions">Chimanimani Technologies: Sovereign AI · Quant · Robotics Compute</a>
+          <a href="#div-technologies" onclick="setScoperDivision('technology')">AUBAN TECHNOLOGIES: CYBER DEFENCE · CLOUD · DATA &amp; AI · OPS</a>
+          <a href="#div-advisory" onclick="setScoperDivision('advisory')">AUBAN ADVISORY: CORPORATE ADVISORY &amp; TECH M&amp;A</a>
+          <a href="#div-compute" onclick="setScoperDivision('compute')">CHIMANIMANI TECHNOLOGIES: SOVEREIGN AI · QUANT · ROBOTICS COMPUTE</a>
           <a href="#bridge">Operational Bridge</a>
           <a href="#careers">Careers &amp; Recruitment</a>
           <a href="#partnerships">Strategic Partnerships</a>
-          <a href="#contact">Contact &amp; Demandes d'Intervention</a>
-          <div style="padding: 10px 0; display:flex; gap:8px;">
+          <a href="#contact">Contact &amp; Executive Briefings</a>
+          <a href="/fr" hreflang="fr" lang="fr">Édition française (FR) ↗</a>
+          <div style="padding: 10px 0; display:flex; flex-wrap:wrap; gap:8px;">
             <button type="button" class="header-cta-tech" style="flex:1;" onclick="openOutlookPopout('technology')">Outlook Tech ↗</button>
+            <button type="button" class="header-cta-chim" style="flex:1;" onclick="openOutlookPopout('compute')">Outlook Compute ↗</button>
             <button type="button" class="header-cta-advisory" style="flex:1;" onclick="openOutlookPopout('advisory')">Outlook Advisory ↗</button>
           </div>
         </nav>
@@ -3520,6 +3571,9 @@
           </button>
           <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory')">
             Auban Advisory Mandate (Tech Strategy &amp; M&amp;A) ↗ Outlook
+          </button>
+          <button type="button" class="btn btn-chim" onclick="openOutlookPopout('compute')">
+            Chimanimani Compute Mandate (AI &amp; Quant) ↗ Outlook
           </button>
         </div>
 
@@ -3762,7 +3816,7 @@
           <div>
             <span class="division-badge badge-phosphor">PLATEFORME PRINCIPALE // AUBAN TECHNOLOGIES</span>
             <h3>Auban Technologies</h3>
-            <div class="division-tagline">AUBAN TECHNOLOGIES : CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</div>
+            <div class="division-tagline">AUBAN TECHNOLOGIES: CYBER DEFENCE · CLOUD · DATA &amp; AI · OPS</div>
             <p class="division-desc">
               We architect, modernize, and operate the critical systems underpinning enterprise valuation: Zero Trust cyber defence, sovereign cloud, governed AI, and continuous 24/7 operations.
             </p>
@@ -3854,7 +3908,7 @@
         <!-- DIVISION 2: AUBAN TECHNOLOGIES -->
         <article id="div-advisory" class="division-card card-advisory crosshair-corner">
           <div>
-            <span class="division-badge badge-brass">DIVISION CONSEIL // AUBAN ADVISORY</span>
+            <span class="division-badge badge-brass">ADVISORY DIVISION // AUBAN ADVISORY</span>
             <h3>Auban Advisory</h3>
             <div class="division-tagline">AUBAN ADVISORY: TECHNOLOGY CORPORATE CONSULTANCY · TECH M&amp;A · DUE DILIGENCE</div>
             <p class="division-desc">
@@ -4002,10 +4056,10 @@
                 <span class="blueprint-badge badge-chim-stream">INDUSTRIAL-GRADE COMPUTE ENGINEERING</span>
               </div>
               <div class="blueprint-media-banner">
-                <img src="assets/sovereign-datacenter-vault.webp" alt="Sovereign compute campus with high-density racks and industrial power engineering for Chimanimani Technologies" width="1672" height="941" loading="lazy" class="blueprint-picture">
+                <img src="assets/sovereign-compute-architecture.webp" alt="High-density compute rack prototype for Chimanimani Technologies with copper power busbars and optical fibre interconnects" width="1344" height="756" loading="lazy" class="blueprint-picture">
                 <div class="blueprint-picture-caption">
-                  <span class="caption-tag caption-tag-chim">SOVEREIGN COMPUTE CAMPUS</span>
-                  <span>High-density racks, inter-campus fibre and industrial-grade power engineering</span>
+                  <span class="caption-tag caption-tag-chim">SOVEREIGN COMPUTE ENGINEERING</span>
+                  <span>High-density rack architecture, optical interconnects and industrial power engineering</span>
                 </div>
               </div>
               <div class="defense-layers-grid">
@@ -4120,6 +4174,14 @@
         <p style="color:#9cb0a0;">Auban Technologies leads design, hardening and operations. Its Auban Advisory division covers transactions, governance and the trade-offs that define the right technical trajectory.</p>
       </div>
 
+      <div class="section-showcase-wrap crosshair-corner">
+        <img src="assets/operational-bridge.webp" width="1344" height="756" alt="Architectural steel-and-glass bridge linking two dark slate pavilions at twilight" loading="lazy" class="section-showcase-img">
+        <div class="section-showcase-hud">
+          <span class="showcase-pill showcase-pill-brass">INTEGRATED OPERATIONAL BRIDGE</span>
+          <span class="showcase-caption">EXECUTION CONTINUITY ACROSS ADVISORY DUE DILIGENCE, CYBER ENGINEERING AND SOVEREIGN COMPUTE</span>
+        </div>
+      </div>
+
       <div class="bridge-cards-grid">
         <div class="bridge-step-card">
           <div>
@@ -4128,7 +4190,7 @@
             <p>
               Before committing capital to an acquisition, carve-out, or heavy infrastructure project, we quantify technical debt, cyber exposure, regulatory exposure, and actual separation costs.
             </p>
-            <span class="bridge-output"><strong>Livrable:</strong> risks, dependencies and decision options.</span>
+            <span class="bridge-output"><strong>Deliverable:</strong> risks, dependencies and decision options.</span>
           </div>
           <div class="bridge-meta">
             ADVISORY MANDATE: TECH &amp; CYBER DUE DILIGENCE
@@ -4142,7 +4204,7 @@
             <p>
               From the moment the decision is made or the deal is signed, we engage engineering squads to execute the trajectory: Day 1 separation, cloud migration, Zero Trust remediation and digital product deployment.
             </p>
-            <span class="bridge-output"><strong>Livrable:</strong> target architecture, priorities and transition plan.</span>
+            <span class="bridge-output"><strong>Deliverable:</strong> target architecture, priorities and transition plan.</span>
           </div>
           <div class="bridge-meta">
             TECHNOLOGY MANDATE: ENGINEERING SPRINT &amp; PMI
@@ -4156,7 +4218,7 @@
             <p>
               We anchor performance over time: automated drift detection, traceable evidence via Aude for auditors and insurers, and full handover to internal teams.
             </p>
-            <span class="bridge-output"><strong>Livrable:</strong> controls, gap tracking and knowledge transfer.</span>
+            <span class="bridge-output"><strong>Deliverable:</strong> controls, gap tracking and knowledge transfer.</span>
           </div>
           <div class="bridge-meta">
             AUDE PLATFORMS : ASSURANCE CONTINUE &amp; EVIDENCE
@@ -4295,7 +4357,7 @@
       <div class="insight-heading"><div class="eyebrow eyebrow-brass"><span class="eyebrow-rule"></span>REGULATORY REFERENCE POINTS</div><h2>Requirements translated into concrete decisions.</h2><p>These frameworks structure the questions to ask during a transaction or modernisation. Their application depends on sector, the organisation's role and national law.</p></div>
       <!-- EU REGULATORY WAR ROOM SHOWCASE (DORA / NIS2 / AI ACT) -->
       <div class="section-showcase-wrap crosshair-corner">
-        <img src="assets/dora-compliance-audit.webp" width="1376" height="768" alt="War room de conformité réglementaire européenne DORA et NIS2 chez Auban" loading="lazy" class="section-showcase-img">
+        <img src="assets/dora-compliance-audit.webp" width="1376" height="768" alt="European DORA and NIS2 regulatory compliance briefing room at Auban" loading="lazy" class="section-showcase-img">
         <div class="section-showcase-hud">
           <span class="showcase-pill showcase-pill-brass">EU REGULATORY WAR ROOM</span>
           <span class="showcase-caption">CONTINUOUS DORA AUDIT (ICT RISKS), NIS2 DIRECTIVE &amp; EU AI ACT CRITICAL SYSTEMS CLASSIFICATION</span>
@@ -4336,7 +4398,7 @@
           <figcaption><span class="story-kicker">01 / PLATEFORMES</span><strong>Architecture en production</strong><p>Understanding technical dependencies before modernising.</p></figcaption>
         </figure>
         <figure class="visual-story">
-          <img src="assets/critical-infrastructure.webp" width="1672" height="941" alt="Vue d'un site d'infrastructure énergétique au lever du jour." loading="lazy" decoding="async">
+          <img src="assets/critical-infrastructure.webp" width="1672" height="941" alt="Critical energy infrastructure site at dawn." loading="lazy" decoding="async">
           <figcaption><span class="story-kicker">02 / RESILIENCE</span><strong>Critical systems</strong><p>Connecting cybersecurity, continuity and investment decisions.</p></figcaption>
         </figure>
         <p class="visual-gallery-note">Editorial illustrative images created for the site.</p>
@@ -4480,7 +4542,7 @@
 
       <!-- PRIVATE EQUITY DEALROOM SHOWCASE (M&A / CARVE-OUT STRATEGY) -->
       <div class="section-showcase-wrap crosshair-corner">
-        <img src="assets/private-equity-dealroom.webp" width="1376" height="768" alt="Dealroom de Private Equity et comité d'investissement M&A chez Auban" loading="lazy" class="section-showcase-img">
+        <img src="assets/private-equity-dealroom.webp" width="1376" height="768" alt="Private equity dealroom and M&amp;A investment committee at Auban" loading="lazy" class="section-showcase-img">
         <div class="section-showcase-hud">
           <span class="showcase-pill showcase-pill-brass">STRATEGIC TECH M&amp;A DEALROOM</span>
           <span class="showcase-caption">EXECUTIVE ARBITRAGE, EBITDA MODELING, CARVE-OUT SEPARATION OVERSIGHT &amp; RAPID DUE DILIGENCE</span>
@@ -4533,7 +4595,7 @@
           <div>
             <div class="pkg-top">
               <span class="pkg-dur">4 to 6 weeks</span>
-              <span class="pkg-band">DATA &amp; IA</span>
+              <span class="pkg-band">DATA &amp; AI</span>
             </div>
             <h3>AI Operating Model Sprint</h3>
             <p>AI industrialization: high-ROI use case portfolio, EU AI Act risk classification, and enterprise LLMOps architecture.</p>
@@ -4735,7 +4797,7 @@
             AUDE PRODUCTS &amp; ACCELERATORS
           </div>
           <h2 style="color:white;">
-            La gamme logicielle Aude :
+            The Aude software suite:
             <br>
             <span class="highlight-military">continuous evidence, visibility and resilience.</span>
           </h2>
@@ -4747,7 +4809,7 @@
 
       <!-- AUDE PLATFORM CORE SHOWCASE (DETERMINISTIC AI & AUDIT VAULT) -->
       <div class="section-showcase-wrap crosshair-corner">
-        <img src="assets/aude-intelligence-core.webp" width="1376" height="768" alt="Enclave souveraine de calcul et registre cryptographique Aude en France" loading="lazy" class="section-showcase-img">
+        <img src="assets/aude-intelligence-core.webp" width="1376" height="768" alt="Aude sovereign compute enclave and cryptographic audit ledger in France" loading="lazy" class="section-showcase-img">
         <div class="section-showcase-hud">
           <span class="showcase-pill showcase-pill-phosphor">AUDE CORE // SOVEREIGN ENCLAVE</span>
           <span class="showcase-caption">DETERMINISTIC INTELLIGENCE, SHA-256 CONTINUOUS EVIDENCE LOGS &amp; FOUNDATION INVARIANCE VALIDATION</span>
@@ -4896,12 +4958,12 @@
         </p>
       </div>
 
-      <!-- SOVEREIGN DATACENTER & ENCLAVES SHOWCASE (SECNUMCLOUD) -->
+      <!-- EXECUTIVE BRIEFING & MANDATE SCOPER SHOWCASE -->
       <div class="section-showcase-wrap crosshair-corner">
-        <img src="assets/sovereign-datacenter-vault.webp" width="1376" height="768" alt="Coffre-fort datacenter SecNumCloud et infrastructure souveraine qualifiée" loading="lazy" class="section-showcase-img">
+        <img src="assets/executive-mandate-scoper.webp" width="1344" height="756" alt="European executive briefing room with illuminated topographic grid and brass dividers" loading="lazy" class="section-showcase-img">
         <div class="section-showcase-hud">
-          <span class="showcase-pill showcase-pill-blue">SECNUMCLOUD INFRASTRUCTURE</span>
-          <span class="showcase-caption">EUROPEAN SOVEREIGN VAULTS, REINFORCED AIRLOCKS &amp; HIGH-RESILIENCE HSM HARDWARE MODULES</span>
+          <span class="showcase-pill showcase-pill-brass">CONFIDENTIAL EXECUTIVE BRIEFING</span>
+          <span class="showcase-caption">PARTNER-LEVEL SCOPING ACROSS SIX EUROPEAN HUBS · FORMAL NDA</span>
         </div>
       </div>
 
@@ -4943,7 +5005,7 @@
           <div class="scoper-options-grid">
             <button type="button" class="scoper-btn active" data-step="division" data-val="technology">
               <strong>Auban Technologies</strong>
-              <span>CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
+              <span>CYBER DEFENCE · CLOUD · DATA &amp; AI · OPS</span>
             </button>
             <button type="button" class="scoper-btn" data-step="division" data-val="advisory">
               <strong>Auban Advisory</strong>
@@ -5002,11 +5064,14 @@
         <div class="scoper-summary-tray">
           <div class="summary-text-block">
             <strong>Executive Briefing Summary</strong>
-            <p id="scoperSummaryText">Mandat : Cybersecurity &amp; Operational Resilience · Division : Auban Technologies · Profil : ETI / Mid-Market · Horizon : Urgent (&lt;30j)</p>
+            <p id="scoperSummaryText">Mandate: Cybersecurity &amp; Operational Resilience · Division: Auban Technologies · Profile: Mid-Market Enterprise (€50M - €1B) · Horizon: Immediate (&lt; 30 days)</p>
           </div>
-          <a href="mailto:info@auban.fr?subject=Demande%20de%20cadrage%20Auban&body=Bonjour%20%C3%A0%20l%27%C3%A9quipe%20Auban," id="scoperMailtoBtn" class="btn btn-brass">
-            Submit confidential brief →
-          </a>
+          <div class="scoper-actions">
+            <a href="mailto:info@auban.fr?subject=Executive%20Scoping%20Request%20-%20Auban&body=Hello%20Auban%20Team%2C" id="scoperMailtoBtn" class="btn btn-brass">
+              Submit confidential brief →
+            </a>
+            <button type="button" id="scoperCopyBtn" class="btn btn-copy-brief">Copy brief</button>
+          </div>
         </div>
       </div>
     </div>
@@ -5103,8 +5168,8 @@
             <li>ANSSI ReCyF</li>
             <li>Defence Architecture</li>
           </ul>
-          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology', 'Candidature : Directeur de Mission Cyber Defence & DORA')">
-            Postuler via Outlook ↗
+          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology', 'Application: Engagement Director Cyber Defence &amp; DORA')">
+            Apply via Outlook ↗
           </button>
         </article>
 
@@ -5124,8 +5189,8 @@
             <li>Carve-Out TSA</li>
             <li>Private Equity</li>
           </ul>
-          <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Candidature : Principal Tech Corporate Consultancy')">
-            Postuler via Outlook ↗
+          <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Application: Principal Tech Corporate Consultancy')">
+            Apply via Outlook ↗
           </button>
         </article>
 
@@ -5145,8 +5210,8 @@
             <li>Kubernetes Hardening</li>
             <li>SRE 24/7</li>
           </ul>
-          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology', 'Candidature : Lead Architect Sovereign Cloud')">
-            Postuler via Outlook ↗
+          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('technology', 'Application: Lead Architect Sovereign Cloud')">
+            Apply via Outlook ↗
           </button>
         </article>
 
@@ -5162,12 +5227,12 @@
           </p>
           <ul class="career-tags">
             <li>EU AI Act</li>
-            <li>LLMOps Souverain</li>
+            <li>Sovereign LLMOps</li>
             <li>Data Governance</li>
             <li>Zero Leakage</li>
           </ul>
-          <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Candidature : Senior Consultant AI Governance')">
-            Postuler via Outlook ↗
+          <button type="button" class="btn btn-brass" onclick="openOutlookPopout('advisory', 'Application: Senior Consultant AI Governance')">
+            Apply via Outlook ↗
           </button>
         </article>
         <!-- Position 5: Chimanimani Compute Engineering -->
@@ -5186,8 +5251,8 @@
             <li>Fibre Topology</li>
             <li>Sovereign AI</li>
           </ul>
-          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('compute', 'Candidature : Principal Engineer Sovereign Compute Infrastructure')">
-            Postuler via Outlook ↗
+          <button type="button" class="btn btn-phosphor" onclick="openOutlookPopout('compute', 'Application: Principal Engineer Sovereign Compute Infrastructure')">
+            Apply via Outlook ↗
           </button>
         </article>
       </div>
@@ -5201,7 +5266,7 @@
           </p>
         </div>
         <div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
-          <a href="mailto:careers@auban.fr?subject=Candidature%20Spontanee%20Auban&body=Madame%2C%20Monsieur%2C%0A%0AJe%20souhaite%20soumettre%20ma%20candidature%20pour%20rejoindre%20Auban%20%3A%0A%0A-%20Domaine%20d%27expertise%20%3A%20%0A-%20Hub%20souhait%C3%A9%20(London%20%2F%20Paris%20%2F%20Luxembourg%20%2F%20Amsterdam%20%2F%20Bruxelles%20%2F%20Lille)%20%3A%20%0A-%20Lien%20LinkedIn%20%2F%20Profil%20%3A%20%0A%0ACordialement." class="btn btn-brass">
+          <a href="mailto:careers@auban.fr?subject=Speculative%20Application%20-%20Auban&body=Dear%20Auban%20Team%2C%0A%0AI%20would%20like%20to%20submit%20my%20application%20to%20join%20Auban%3A%0A%0A-%20Area%20of%20expertise%3A%20%0A-%20Preferred%20hub%20(London%20%2F%20Paris%20%2F%20Luxembourg%20%2F%20Amsterdam%20%2F%20Brussels%20%2F%20Lille)%3A%20%0A-%20LinkedIn%20%2F%20Profile%20link%3A%20%0A%0AKind%20regards." class="btn btn-brass">
             Contact Talent Acquisition: careers@auban.fr ↗
           </a>
         </div>
@@ -5549,11 +5614,11 @@
 
         <div class="footer-col">
           <h5>Auban Technologies</h5>
-          <span style="display:block; font-family:var(--font-mono); font-size:10px; color:var(--phosphor-bright); margin-bottom:12px; font-weight:750;">CYBER DEFENCE · CLOUD · DATA &amp; IA · OPS</span>
+          <span style="display:block; font-family:var(--font-mono); font-size:10px; color:var(--phosphor-bright); margin-bottom:12px; font-weight:750;">CYBER DEFENCE · CLOUD · DATA &amp; AI · OPS</span>
           <div class="footer-links">
             <a href="#div-technologies">Zero Trust Cybersecurity &amp; Cyber Defence</a>
-            <a href="#div-technologies">Cloud Souverain &amp; Digital Core</a>
-            <a href="#divisions">Data d'Entreprise &amp; LLMOps</a>
+            <a href="#div-technologies">Sovereign Cloud &amp; Digital Core</a>
+            <a href="#divisions">Enterprise Data &amp; LLMOps</a>
             <a href="#divisions">Digital Engineering &amp; SRE</a>
             <a href="#packages">ETRR Resilience Sprint</a>
             <a href="#aude">Aude Software Platform</a>
@@ -5792,8 +5857,8 @@
 
     // 4. Interactive Scoper Engine
     const scoperState = {
-      mandate: "Cybersécurité & Résilience",
-      division: "Auban Technologies : Cyber Defence · Cloud · Data & IA · Ops",
+      mandate: "Cybersecurity & Operational Resilience",
+      division: "Auban Technologies: Cyber Defence · Cloud · Data & AI · Ops",
       size: "Mid-Market Enterprise (€50M - €1B)",
       time: "Immediate (< 30 days)"
     };
@@ -5807,9 +5872,9 @@
       ai: "Enterprise Data, AI & Automation"
     };
     const divisionMap = {
-      advisory: "Auban Advisory : M&A · Transactions · Corporate Finance",
-      technology: "Auban Technologies : Cyber Defence · Cloud · Data & AI · Ops",
-      compute: "Chimanimani Technologies : Sovereign AI · Quant · Robotics Compute",
+      advisory: "Auban Advisory: M&A · Transactions · Corporate Finance",
+      technology: "Auban Technologies: Cyber Defence · Cloud · Data & AI · Ops",
+      compute: "Chimanimani Technologies: Sovereign AI · Quant · Robotics Compute",
       integrated: "Integrated Engagement (Auban Advisory + Auban Technologies)"
     };
     const sizeMap = {
@@ -5844,9 +5909,24 @@
       const summaryText = `Mandate: ${scoperState.mandate} · Division: ${scoperState.division} · Profile: ${scoperState.size} · Horizon: ${scoperState.time}`;
       document.getElementById('scoperSummaryText').textContent = summaryText;
 
-      const mailSubject = encodeURIComponent(`Demande de cadrage exécutif : ${scoperState.mandate} (${scoperState.division})`);
-      const mailBody = encodeURIComponent(`Hello Auban Team,\n\nI would like to arrange a confidential executive consultation regarding our organization :\n\n- Mandat prioritaire : ${scoperState.mandate}\n- Division sollicitée : ${scoperState.division}\n- Profil d'organisation : ${scoperState.size}\n- Horizon d'engagement : ${scoperState.time}\n\nLooking forward to our conversation,\nKind regards.`);
+      const mailSubject = encodeURIComponent(`Executive Scoping Request: ${scoperState.mandate} (${scoperState.division})`);
+      const mailBody = encodeURIComponent(`Hello Auban Team,\n\nI would like to arrange a confidential executive consultation regarding our organization:\n\n- Priority mandate: ${scoperState.mandate}\n- Division requested: ${scoperState.division}\n- Organization profile: ${scoperState.size}\n- Engagement horizon: ${scoperState.time}\n\nLooking forward to our conversation,\nKind regards.`);
       document.getElementById('scoperMailtoBtn').setAttribute('href', `mailto:info@auban.fr?subject=${mailSubject}&body=${mailBody}`);
+    }
+
+    const scoperCopyBtn = document.getElementById('scoperCopyBtn');
+    if (scoperCopyBtn) {
+      scoperCopyBtn.addEventListener('click', async () => {
+        const host = (location.hostname || '').toLowerCase();
+        const email = (host === 'auban.eu' || host.slice(-8) === 'auban.eu') ? 'info@auban.eu' : 'info@auban.fr';
+        const txt = `To: ${email}\nSubject: Executive Scoping Request — ${scoperState.mandate} (${scoperState.division})\n\n- Priority mandate: ${scoperState.mandate}\n- Division requested: ${scoperState.division}\n- Organization profile: ${scoperState.size}\n- Engagement horizon: ${scoperState.time}`;
+        try {
+          await navigator.clipboard.writeText(txt);
+          scoperCopyBtn.textContent = `Brief copied (${email})`;
+        } catch {
+          scoperCopyBtn.textContent = email;
+        }
+      });
     }
 
     function setScoperDivision(divKey) {
@@ -6357,6 +6437,10 @@
 (function(){
   var host = (location.hostname || '').toLowerCase();
   if (host !== 'auban.eu' && host.slice(-8) !== 'auban.eu') return;
+  var can = document.querySelector('link[rel="canonical"]');
+  if (can) can.setAttribute('href', 'https://www.auban.eu/');
+  var ogu = document.querySelector('meta[property="og:url"]');
+  if (ogu) ogu.setAttribute('content', 'https://www.auban.eu/');
   function fixText(s){ return s.split('@auban.fr').join('@auban.eu'); }
   function fixNode(n){
     if (n.nodeType === 3) {
