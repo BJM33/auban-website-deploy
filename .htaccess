@@ -1,8 +1,13 @@
 # ----------------------------------------------------------------------
 # AUBAN - OVHcloud Web Hosting Configuration (.htaccess)
+# Two canonical editions, two canonical hosts:
+#   French  -> https://auban.fr/
+#   English -> https://www.auban.eu/
+# Every other address for the same content is permanently redirected
+# to one of those two, so each page has exactly one indexable URL.
 # ----------------------------------------------------------------------
 
-# 1. Domain-aware root dispatch, HTTPS & Clean Language URLs
+# 1. Domain-aware root dispatch, HTTPS & canonical hosts
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
@@ -10,16 +15,42 @@
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-  # auban.eu serves the English edition at its root
+  # Language and page-file redirects come first, so every address reaches its
+  # final canonical URL in a single hop instead of a chain of two.
+
+  # The English edition has exactly one address: https://www.auban.eu/
+  # Every English URL - on auban.fr and on the .eu host alike - is redirected
+  # there, including the old /en and /en.html bookmarks.
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
+  RewriteRule ^en(\.html|/)?$ https://www.auban.eu/ [L,R=301]
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
+  RewriteRule ^en(\.html|/)?$ https://www.auban.eu/ [L,R=301]
+
+  # The French edition has exactly one address: https://auban.fr/
+  # /fr on the .eu host points back to the French home.
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
+  RewriteRule ^fr/?$ https://auban.fr/ [L,R=301]
+
+  # The page files themselves are not indexable addresses either.
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
+  RewriteRule ^index\.html$ https://auban.fr/ [L,R=301]
+
+  # Canonical hosts. www.auban.fr folds into auban.fr; auban.eu folds into
+  # www.auban.eu. Both hostnames are already served from the same webroot.
+  RewriteCond %{HTTP_HOST} ^www\.auban\.fr$ [NC]
+  RewriteRule ^(.*)$ https://auban.fr/$1 [L,R=301]
+  RewriteCond %{HTTP_HOST} ^auban\.eu$ [NC]
+  RewriteRule ^(.*)$ https://www.auban.eu/$1 [L,R=301]
+
+  # Root dispatch: auban.eu serves the English edition, auban.fr the French one
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
   RewriteRule ^$ en.html [L]
 
-  # auban.fr serves the French edition at its root
   RewriteCond %{HTTP_HOST} !^(www\.)?auban\.eu$ [NC]
   RewriteRule ^$ index.html [L]
 
-  # Clean multi-language routes
-  RewriteRule ^en/?$ en.html [L,QSA]
+  # Clean French route
+  RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
   RewriteRule ^fr/?$ index.html [L,QSA]
 </IfModule>
 
@@ -28,14 +59,13 @@
   Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
   Header set X-Content-Type-Options "nosniff"
   Header set X-Frame-Options "SAMEORIGIN"
-  Header set X-XSS-Protection "1; mode=block"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
 </IfModule>
 
 # 3. Gzip / Deflate Compression for Speed & Bandwidth
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml font/woff2
 </IfModule>
 
 # 4. Asset Caching Strategy
@@ -50,5 +80,6 @@
   ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType image/x-icon "access plus 1 year"
   ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType application/manifest+json "access plus 1 week"
 </IfModule>
