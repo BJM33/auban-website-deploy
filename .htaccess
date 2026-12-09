@@ -23,13 +23,13 @@
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.fr$ [NC]
   RewriteRule ^en(\.html|/)?$ https://www.auban.eu/ [L,R=301]
 
-  # On the .eu host only /en and /en/ are redirected. The file itself is
-  # NOT redirected, because the root dispatch below rewrites internally to
-  # en.html: Apache re-runs the ruleset on the rewritten path, and a rule
-  # matching en.html would send it straight back to the root - a loop.
-  # The canonical link on the page consolidates /en.html instead.
+  # On the .eu host, /en and /en/ serve the English file internally. They are
+  # NOT redirected: a redirect to the request's own host is internalised by
+  # Apache instead of being sent to the browser, so it would simply re-enter
+  # these rules and serve the file anyway. The canonical link on the page
+  # consolidates /en.html, /en and /en/ onto https://www.auban.eu/.
   RewriteCond %{HTTP_HOST} ^(www\.)?auban\.eu$ [NC]
-  RewriteRule ^en/?$ https://www.auban.eu/ [L,R=301]
+  RewriteRule ^en/?$ en.html [L,QSA]
 
   # The French edition has exactly one address: https://auban.fr/
   # /fr on the .eu host points back to the French home.
